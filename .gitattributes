@@ -1,0 +1,4 @@
+*.kt linguist-language=Kotlin
+*.kts linguist-language=Kotlin
+.gradle/** linguist-generated=true
+**/build/** linguist-generated=true
