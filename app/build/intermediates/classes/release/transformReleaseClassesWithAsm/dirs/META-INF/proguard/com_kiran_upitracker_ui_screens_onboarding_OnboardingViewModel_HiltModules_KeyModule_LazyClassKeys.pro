@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.onboarding.OnboardingViewModel

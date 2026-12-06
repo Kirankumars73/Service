@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kiran.upitracker.parsing.FieldExtractorsTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-06T10:23:40.441Z" hostname="Prime" time="0.003">
+  <properties/>
+  <testcase name="extractFields_pass1Cases_extractCorrectly" classname="com.kiran.upitracker.parsing.FieldExtractorsTest" time="0.002"/>
+  <testcase name="extractFields_breakList_handlesTrickyFormats" classname="com.kiran.upitracker.parsing.FieldExtractorsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

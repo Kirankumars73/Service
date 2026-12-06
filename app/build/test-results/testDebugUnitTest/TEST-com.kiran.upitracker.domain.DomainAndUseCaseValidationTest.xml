@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kiran.upitracker.domain.DomainAndUseCaseValidationTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-06T10:23:32.988Z" hostname="Prime" time="0.32">
+  <properties/>
+  <testcase name="moneyOperatorsAndBoundaryValues_workWithoutOverflowOrFloatLoss" classname="com.kiran.upitracker.domain.DomainAndUseCaseValidationTest" time="0.051"/>
+  <testcase name="categorizer_respectsPriorityOrderingAndIgnoresBlankLearn" classname="com.kiran.upitracker.domain.DomainAndUseCaseValidationTest" time="0.053"/>
+  <testcase name="duplicateResolver_allowsSameAmountAndPayeeWithinSameMinuteWhenUpiRefsDiffer" classname="com.kiran.upitracker.domain.DomainAndUseCaseValidationTest" time="0.081"/>
+  <testcase name="dailySeriesAndMonthlyPlanOverview_coverAllRangesBoundariesAndOverspend" classname="com.kiran.upitracker.domain.DomainAndUseCaseValidationTest" time="0.123"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

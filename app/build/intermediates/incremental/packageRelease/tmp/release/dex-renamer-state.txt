@@ -1,0 +1,4 @@
+#Sun Dec 06 15:56:41 IST 2026
+base.0=/home/kiran/Service/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

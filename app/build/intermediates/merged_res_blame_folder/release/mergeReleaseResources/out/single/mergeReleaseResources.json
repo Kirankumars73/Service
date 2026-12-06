@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-release-53:/xml_data_extraction_rules.xml.flat",
+        "source": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-main-54:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-release-53:/font_inter_regular.ttf.flat",
+        "source": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-main-54:/font/inter_regular.ttf"
+    },
+    {
+        "merged": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-release-53:/xml_backup_rules.xml.flat",
+        "source": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-main-54:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-release-53:/font_inter_light.ttf.flat",
+        "source": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-main-54:/font/inter_light.ttf"
+    },
+    {
+        "merged": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-release-53:/font_inter_medium.ttf.flat",
+        "source": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-main-54:/font/inter_medium.ttf"
+    },
+    {
+        "merged": "com.kiran.upitracker.app-release-53:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.kiran.upitracker.app-main-54:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-release-53:/font_inter_semibold.ttf.flat",
+        "source": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-main-54:/font/inter_semibold.ttf"
+    },
+    {
+        "merged": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-release-53:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-main-54:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-release-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/kiran/.gradle/daemon/9.9.3/com.kiran.upitracker.app-main-54:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

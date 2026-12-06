@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kiran.upitracker.data.db.MigrationAndRepoTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-06T10:23:32.585Z" hostname="Prime" time="0.201">
+  <properties/>
+  <testcase name="transactionRepository_coversUpdateDetailsDeleteAndRestore" classname="com.kiran.upitracker.data.db.MigrationAndRepoTest" time="0.051"/>
+  <testcase name="rawMessageAndMetadataAndPlanRepositories_coverAllMethods" classname="com.kiran.upitracker.data.db.MigrationAndRepoTest" time="0.098"/>
+  <testcase name="migration1To2_createsMonthlyBudgetAndAllocationTablesCleanly" classname="com.kiran.upitracker.data.db.MigrationAndRepoTest" time="0.046"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

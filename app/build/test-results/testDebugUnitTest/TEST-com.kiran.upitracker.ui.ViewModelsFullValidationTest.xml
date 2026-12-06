@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kiran.upitracker.ui.ViewModelsFullValidationTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-06T10:23:42.569Z" hostname="Prime" time="0.185">
+  <properties/>
+  <testcase name="activityAndInsightsViewModels_coverAllFiltersSearchAndToggles" classname="com.kiran.upitracker.ui.ViewModelsFullValidationTest" time="0.043"/>
+  <testcase name="transactionDetail_andOnboardingResetAfterDeleteAllData_workCleanly" classname="com.kiran.upitracker.ui.ViewModelsFullValidationTest" time="0.093"/>
+  <testcase name="todayViewModel_coversMonthlyPlanAllocationsAndQuickTagging" classname="com.kiran.upitracker.ui.ViewModelsFullValidationTest" time="0.047"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

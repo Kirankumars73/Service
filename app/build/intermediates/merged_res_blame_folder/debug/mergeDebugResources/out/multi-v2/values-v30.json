@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.kiran.upitracker.app-mergeDebugResources-52:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/home/kiran/.gradle/caches/9.9.3/transforms/42cc6238bccb469ea9bc223e53aa8125/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

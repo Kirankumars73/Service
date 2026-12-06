@@ -1,0 +1,9 @@
+com.kiran.upitracker.app-pngs-0 /home/kiran/Service/app/build/generated/res/pngs/release
+com.kiran.upitracker.app-updated_navigation_xml-1 /home/kiran/Service/app/build/generated/updated_navigation_xml/release
+com.kiran.upitracker.app-packageReleaseResources-2 /home/kiran/Service/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.kiran.upitracker.app-packageReleaseResources-3 /home/kiran/Service/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.kiran.upitracker.app-merged-not-compiled-resources-4 /home/kiran/Service/app/build/intermediates/merged-not-compiled-resources/release
+com.kiran.upitracker.app-release-5 /home/kiran/Service/app/build/intermediates/merged_res/release/mergeReleaseResources
+com.kiran.upitracker.app-main-6 /home/kiran/Service/app/src/main/res
+com.kiran.upitracker.app-release-7 /home/kiran/Service/app/src/release/res
+gradleHome-0 /home/kiran/.gradle

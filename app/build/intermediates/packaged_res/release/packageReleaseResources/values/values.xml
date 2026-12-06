@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_bg">#000000</color>
+    <string name="activity_empty">No payments yet. New UPI payments appear here automatically.</string>
+    <string name="app_name">UPI Tracker</string>
+    <string name="delete_all_action">Delete everything</string>
+    <string name="delete_all_prompt">Delete all payments and settings from this phone? This can\'t be undone.</string>
+    <string name="import_progress">Importing the last 30 days</string>
+    <string name="notif_listener_label">UPI Tracker Payee Enricher</string>
+    <string name="onboarding_privacy">Bank alerts are read on this phone only. Nothing is ever uploaded.</string>
+    <string name="onboarding_title">Your UPI spending,\ntracked automatically.</string>
+    <string name="review_item_missing_amount">Couldn\'t read the amount. Add it to save this payment.</string>
+    <string name="sms_permission_denied">SMS access is off, so payments can\'t be tracked automatically. Turn it on in Settings.</string>
+    <string name="sms_permission_rationale">Allow SMS access so the app can read bank alerts on this phone. Messages never leave your device.</string>
+    <string name="today_empty">Nothing spent today.</string>
+    <style name="Theme.UpiTracker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

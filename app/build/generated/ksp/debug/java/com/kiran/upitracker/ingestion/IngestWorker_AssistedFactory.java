@@ -1,0 +1,10 @@
+package com.kiran.upitracker.ingestion;
+
+import androidx.hilt.work.WorkerAssistedFactory;
+import dagger.assisted.AssistedFactory;
+import javax.annotation.processing.Generated;
+
+@Generated("androidx.hilt.AndroidXHiltProcessor")
+@AssistedFactory
+public interface IngestWorker_AssistedFactory extends WorkerAssistedFactory<IngestWorker> {
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kiran.upitracker.ProjectFoundationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-06T10:23:31.675Z" hostname="Prime" time="0.014">
+  <properties/>
+  <testcase name="baselineTestPasses" classname="com.kiran.upitracker.ProjectFoundationTest" time="0.014"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

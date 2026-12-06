@@ -1,0 +1,1175 @@
+androidx.profileinstaller.ProfileInstallerInitializer
+androidx.work.WorkerParameters
+com.kiran.upitracker.data.db.AppDatabase
+androidx.window.layout.adapter.sidecar.SidecarCompat$TranslatingCallback
+androidx.window.reflection.Predicate2
+androidx.work.impl.background.systemalarm.RescheduleReceiver
+kotlin.coroutines.jvm.internal.BaseContinuationImpl
+androidx.compose.foundation.layout.UnionInsetsConsumingModifierElement
+androidx.core.app.RemoteActionCompat
+androidx.compose.ui.graphics.GraphicsLayerElement
+androidx.compose.foundation.text.TextFieldSizeElement
+androidx.compose.ui.input.key.KeyInputElement
+androidx.compose.foundation.layout.IntrinsicWidthElement
+androidx.compose.foundation.text.modifiers.TextStringSimpleElement
+androidx.compose.foundation.text.HeightInLinesElement
+androidx.compose.material3.ThumbElement
+androidx.compose.foundation.ScrollingLayoutElement
+androidx.compose.foundation.text.modifiers.TextAnnotatedStringElement
+dagger.hilt.android.internal.lifecycle.DefaultViewModelFactories$ActivityEntryPoint
+androidx.navigation.compose.ComposeNavGraphNavigator
+com.kiran.upitracker.ui.screens.today.TodayViewModel
+androidx.compose.ui.layout.OnSizeChangedModifier
+androidx.compose.foundation.text.input.internal.CoreTextFieldSemanticsModifier
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1
+androidx.lifecycle.LegacySavedStateHandleController$OnRecreation
+android.support.v4.app.RemoteActionCompatParcelizer
+com.kiran.upitracker.ui.screens.detail.TransactionDetailViewModel
+androidx.compose.foundation.text.modifiers.SelectionModifierElement
+androidx.compose.ui.draw.PainterElement
+androidx.compose.ui.input.pointer.SuspendPointerInputElement
+dagger.hilt.android.internal.managers.ServiceComponentManager$ServiceComponentBuilderEntryPoint
+androidx.work.impl.diagnostics.DiagnosticsReceiver
+androidx.core.graphics.drawable.IconCompat
+androidx.work.impl.WorkDatabase_Impl
+androidx.compose.foundation.layout.AlignmentLineOffsetDpElement
+androidx.compose.foundation.layout.PaddingValuesElement
+com.kiran.upitracker.data.db.entity.MonthlyAllocationEntity
+dagger.hilt.android.internal.lifecycle.HiltViewModelFactory$ActivityCreatorEntryPoint
+androidx.navigation.SavedStateViewModel
+androidx.window.reflection.Consumer2
+androidx.compose.foundation.layout.InsetsPaddingModifierElement
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback
+com.kiran.upitracker.ingestion.DefaultSmsIngestionService
+androidx.compose.ui.graphics.BlockGraphicsLayerElement
+dagger.hilt.android.internal.lifecycle.DefaultViewModelFactories$InternalFactoryFactory
+androidx.work.impl.model.WorkProgress
+dagger.hilt.android.internal.managers.ActivityRetainedComponentManager$ActivityRetainedLifecycleEntryPoint
+androidx.window.area.reflectionguard.ExtensionWindowAreaStatusRequirements
+androidx.emoji2.text.EmojiCompatInitializer
+com.kiran.upitracker.ingestion.NotificationEnricher_GeneratedInjector
+androidx.compose.animation.VeilModifierElement
+androidx.compose.ui.draganddrop.AndroidDragAndDropManager$modifier$1
+androidx.profileinstaller.ProfileInstallReceiver
+com.kiran.upitracker.parsing.banks.HdfcBankParser
+androidx.lifecycle.ProcessLifecycleOwner$attach$1
+com.kiran.upitracker.ingestion.WorkManagerIngestScheduler
+androidx.compose.ui.input.pointer.PointerInputEventHandler
+com.kiran.upitracker.parsing.AllowlistBankSenderFilter
+com.kiran.upitracker.domain.usecase.GetTodaySummaryUseCase
+dagger.hilt.android.internal.lifecycle.HiltWrapper_HiltViewModelFactory_ActivityCreatorEntryPoint
+com.kiran.upitracker.app.MainActivity_GeneratedInjector
+androidx.compose.foundation.text.contextmenu.modifier.TextContextMenuToolbarHandlerElement
+androidx.compose.material3.internal.ChildSemanticsNodeElement
+androidx.compose.foundation.text.handwriting.StylusHandwritingElement
+androidx.compose.ui.focus.FocusChangedElement
+androidx.compose.ui.layout.LayoutElement
+androidx.compose.ui.input.pointer.StylusHoverIconModifierElement
+androidx.annotation.Keep
+androidx.graphics.path.ConicConverter
+com.kiran.upitracker.data.repo.MetadataRepository
+androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringElement
+androidx.compose.foundation.layout.FillElement
+androidx.compose.foundation.lazy.layout.LazyLayoutBeyondBoundsModifierElement
+dagger.hilt.android.internal.lifecycle.HiltViewModelFactory$ViewModelFactoriesEntryPoint
+androidx.compose.animation.ZIndexModifierElement
+com.kiran.upitracker.domain.usecase.GetReviewQueueUseCase
+androidx.room.MultiInstanceInvalidationService
+androidx.lifecycle.ProcessLifecycleInitializer
+androidx.compose.ui.draw.DrawBehindElement
+androidx.work.Worker
+androidx.versionedparcelable.ParcelImpl
+androidx.compose.ui.platform.AndroidComposeView$root$1$1
+androidx.compose.ui.layout.LayoutIdElement
+androidx.lifecycle.ReportFragment$LifecycleCallbacks
+com.kiran.upitracker.ingestion.InboxBackfillWorker
+com.kiran.upitracker.ingestion.IngestWorker
+com.kiran.upitracker.ui.screens.activity.ActivityViewModel
+androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback
+androidx.work.impl.model.WorkSpec
+androidx.work.impl.foreground.SystemForegroundService
+com.kiran.upitracker.data.db.AppDatabase_Impl
+androidx.compose.foundation.MagnifierElement
+androidx.compose.foundation.text.TextFieldSizeConstrainerElement
+androidx.work.impl.WorkDatabase
+com.kiran.upitracker.data.repo.MonthlyPlanRepository
+com.kiran.upitracker.ingestion.NotificationEnrichmentProcessor
+androidx.compose.animation.EnterExitTransitionElement
+com.kiran.upitracker.domain.usecase.ResolveReviewItemUseCase
+androidx.work.impl.model.Dependency
+com.kiran.upitracker.domain.usecase.GetMonthlyBudgetOverviewUseCase
+com.kiran.upitracker.parsing.banks.IciciBankParser
+androidx.work.impl.background.systemjob.SystemJobService
+androidx.navigation.NavGraphNavigator
+com.kiran.upitracker.data.repo.TransactionRepository
+com.kiran.upitracker.parsing.DefaultMessageClassifier
+androidx.compose.foundation.lazy.layout.LazyLayoutSemanticsModifier
+androidx.compose.ui.draw.DrawWithCacheElement
+com.kiran.upitracker.ingestion.NotificationEnricher
+androidx.compose.foundation.lazy.layout.AwaitFirstLayoutModifier
+com.kiran.upitracker.parsing.banks.KotakBankParser
+com.kiran.upitracker.data.db.entity.BankSenderEntity
+kotlinx.coroutines.internal.StackTraceRecoveryKt
+androidx.compose.foundation.layout.BoxChildDataElement
+androidx.compose.material3.internal.ParentSemanticsNodeElement
+androidx.compose.ui.input.pointer.PointerHoverIconModifierElement
+com.kiran.upitracker.app.UpiTrackerApp
+androidx.compose.foundation.layout.OffsetPxElement
+androidx.compose.foundation.selection.ToggleableElement
+androidx.compose.material3.internal.DraggableAnchorsElement
+com.kiran.upitracker.data.db.entity.RawMessageEntity
+androidx.window.layout.adapter.extensions.MulticastConsumer
+androidx.compose.ui.draw.DrawWithContentElement
+androidx.versionedparcelable.CustomVersionedParcelable
+com.kiran.upitracker.ingestion.BackfillProcessor
+com.kiran.upitracker.data.db.entity.MonthlyBudgetEntity
+androidx.compose.foundation.BorderModifierNodeElement
+androidx.compose.foundation.layout.HorizontalAlignElement
+androidx.navigation.compose.DialogNavigator
+androidx.compose.foundation.layout.WrapContentElement
+dagger.hilt.android.internal.managers.ActivityComponentManager$ActivityComponentBuilderEntryPoint
+androidx.compose.foundation.layout.SystemInsetsPaddingModifierElement
+com.kiran.upitracker.domain.usecase.GetCategoryBreakdownUseCase
+androidx.compose.ui.input.nestedscroll.NestedScrollElement
+androidx.compose.foundation.text.contextmenu.modifier.AddTextContextMenuDataComponentsWithContextElement
+androidx.work.CoroutineWorker
+androidx.lifecycle.SavedStateHandlesVM
+androidx.compose.ui.focus.FocusRequesterElement
+com.kiran.upitracker.export.CsvExporter
+com.kiran.upitracker.ui.screens.settings.SettingsViewModel
+com.kiran.upitracker.parsing.banks.AxisBankParser
+com.kiran.upitracker.ingestion.SmsReceiver
+androidx.lifecycle.ReportFragment
+androidx.compose.ui.platform.LifecycleRetainedValuesStoreOwner
+androidx.compose.foundation.layout.SizeElement
+android.support.v4.graphics.drawable.IconCompatParcelizer
+com.kiran.upitracker.domain.DefaultCategorizer
+com.kiran.upitracker.parsing.GenericUpiParser
+androidx.compose.ui.focus.FocusOwnerImpl$modifier$1
+androidx.core.app.CoreComponentFactory
+androidx.work.impl.model.Preference
+androidx.compose.animation.AnimatedContentTransitionScopeImpl$SizeModifierElement
+com.kiran.upitracker.ui.screens.onboarding.OnboardingViewModel
+androidx.compose.foundation.layout.OffsetElement
+com.kiran.upitracker.ingestion.ContentResolverSmsInboxReader
+androidx.compose.foundation.relocation.BringIntoViewRequesterElement
+com.kiran.upitracker.ingestion.IngestionLogStore
+com.kiran.upitracker.ingestion.PaymentTagNotifier
+androidx.startup.InitializationProvider
+androidx.compose.foundation.IndicationModifierElement
+androidx.compose.foundation.layout.UnspecifiedConstraintsElement
+androidx.compose.ui.layout.OnGloballyPositionedElement
+androidx.work.impl.workers.DiagnosticsWorker
+androidx.work.OverwritingInputMerger
+androidx.compose.foundation.text.input.internal.LegacyAdaptingPlatformTextInputModifier
+dagger.hilt.android.internal.managers.ActivityRetainedComponentManager$ActivityRetainedComponentBuilderEntryPoint
+com.kiran.upitracker.ingestion.SmsReceiver_GeneratedInjector
+androidx.compose.foundation.lazy.layout.DisplayingDisappearingItemsElement
+androidx.compose.foundation.layout.PaddingElement
+androidx.work.impl.model.SystemIdInfo
+androidx.compose.foundation.layout.LayoutWeightElement
+androidx.lifecycle.viewmodel.ViewModelStoreProvider$StateHolder
+com.kiran.upitracker.data.db.entity.CategoryEntity
+androidx.work.WorkManagerInitializer
+androidx.window.reflection.JFunction2
+androidx.core.graphics.drawable.IconCompatParcelizer
+androidx.compose.material3.MinimumInteractiveModifier
+androidx.window.area.reflectionguard.ExtensionWindowAreaPresentationRequirements
+androidx.compose.foundation.gestures.ScrollableElement
+androidx.core.app.RemoteActionCompatParcelizer
+androidx.compose.ui.draw.ShadowGraphicsLayerElement
+com.kiran.upitracker.data.db.entity.MerchantRuleEntity
+androidx.work.impl.model.WorkName
+com.kiran.upitracker.ui.screens.insights.InsightsViewModel
+androidx.compose.foundation.FocusableElement
+com.kiran.upitracker.domain.usecase.GetDailySeriesUseCase
+androidx.compose.foundation.BackgroundElement
+androidx.compose.foundation.lazy.layout.TraversablePrefetchStateModifierElement
+androidx.compose.foundation.text.contextmenu.modifier.TextContextMenuGestureElement
+androidx.compose.foundation.OldBorderModifierNodeElement
+androidx.navigation.compose.ComposeNavigator
+androidx.navigation.ActivityNavigator
+com.kiran.upitracker.data.db.entity.TransactionEntity
+androidx.work.impl.model.WorkTag
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements
+androidx.compose.foundation.gestures.AnchoredDraggableElement
+com.kiran.upitracker.parsing.DefaultParserRegistry
+com.kiran.upitracker.domain.DefaultDuplicateResolver
+androidx.compose.foundation.ScrollableAreaElement
+com.kiran.upitracker.data.settings.DataStoreSettingsStore
+com.kiran.upitracker.domain.usecase.GetTopPayeesUseCase
+com.kiran.upitracker.ui.screens.review.ReviewQueueViewModel
+com.kiran.upitracker.app.UpiTrackerApp_GeneratedInjector
+com.kiran.upitracker.parsing.banks.SbiBankParser
+androidx.compose.foundation.ClickableElement
+androidx.navigation.compose.BackStackEntryIdViewModel
+androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+androidx.compose.ui.semantics.AppendedSemanticsElement
+androidx.compose.foundation.OverscrollModifierElement
+androidx.graphics.path.PathIteratorPreApi34Impl
+com.kiran.upitracker.app.MainActivity
+com.kiran.upitracker.ingestion.BackfillScheduler
+androidx.compose.ui.layout.OnLayoutRectChangedElement
+com.kiran.upitracker.data.repo.RawMessageRepository
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_START
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object sendSegment$volatile
+androidx.datastore.preferences.PreferencesProto$StringSet: androidx.datastore.preferences.protobuf.Parser PARSER
+kotlinx.coroutines.internal.LockFreeTaskQueueCore: java.lang.Object _next$volatile
+kotlinx.coroutines.DispatchedCoroutine: int _decision$volatile
+com.kiran.upitracker.ingestion.NotificationEnricher: int $stable
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_STOP
+kotlinx.coroutines.internal.ResizableAtomicArray: java.util.concurrent.atomic.AtomicReferenceArray array
+com.kiran.upitracker.ingestion.InboxBackfillWorker: java.lang.String KEY_TOTAL
+androidx.versionedparcelable.ParcelImpl: android.os.Parcelable$Creator CREATOR
+androidx.work.ListenableWorker: android.content.Context mAppContext
+com.kiran.upitracker.ingestion.InboxBackfillWorker: com.kiran.upitracker.ingestion.BackfillProcessor processor
+kotlinx.coroutines.internal.ConcurrentLinkedListNode: java.lang.Object _next$volatile
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: java.lang.Object tail$volatile
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: long enqIdx$volatile
+kotlin.coroutines.SafeContinuation: java.lang.Object result
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int UNINITIALIZED_SERIALIZED_SIZE
+kotlinx.coroutines.CancellableContinuationImpl: java.lang.Object _parentHandle$volatile
+kotlinx.coroutines.CompletedExceptionally: int _handled$volatile
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Listener listeners
+androidx.compose.runtime.ParcelableSnapshotMutableIntState: android.os.Parcelable$Creator CREATOR
+com.kiran.upitracker.ingestion.Hilt_SmsReceiver: java.lang.Object injectedLock
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int UNINITIALIZED_HASH_CODE
+androidx.datastore.preferences.PreferencesProto$Value: int FLOAT_FIELD_NUMBER
+com.kiran.upitracker.ingestion.SmsReceiver: com.kiran.upitracker.ingestion.SmsReceiver$Companion Companion
+kotlinx.coroutines.EventLoopImplBase: java.lang.Object _queue$volatile
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object _closeCause$volatile
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event$Companion Companion
+com.kiran.upitracker.ingestion.Hilt_SmsReceiver: boolean injected
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: androidx.concurrent.futures.AbstractResolvableFuture$Waiter next
+androidx.compose.ui.platform.ParcelableMapHolder: android.os.Parcelable$Creator CREATOR
+kotlinx.coroutines.android.AndroidExceptionPreHandler: java.lang.Object _preHandler
+com.kiran.upitracker.ingestion.InboxBackfillWorker: java.lang.String KEY_SAVED
+kotlinx.coroutines.flow.StateFlowImpl: java.lang.Object _state$volatile
+com.kiran.upitracker.ingestion.InboxBackfillWorker: java.lang.String WORK_NAME
+com.kiran.upitracker.ingestion.IngestWorker: java.lang.String KEY_BODY
+com.kiran.upitracker.app.MainActivity: com.kiran.upitracker.data.settings.SettingsStore settingsStore
+com.kiran.upitracker.ingestion.InboxBackfillWorker: java.lang.String KEY_PROCESSED
+androidx.datastore.preferences.PreferencesProto$StringSet: int STRINGS_FIELD_NUMBER
+com.kiran.upitracker.ingestion.NotificationEnricher: com.kiran.upitracker.ingestion.NotificationEnrichmentProcessor processor
+androidx.work.ListenableWorker: androidx.work.WorkerParameters mWorkerParams
+com.kiran.upitracker.ingestion.InboxBackfillWorker: java.lang.String ERROR_PERMISSION_MISSING
+androidx.work.ListenableWorker: java.util.concurrent.atomic.AtomicInteger mStopReason
+kotlinx.coroutines.scheduling.CoroutineScheduler: long parkedWorkersStack$volatile
+androidx.compose.runtime.ParcelableSnapshotMutableFloatState: android.os.Parcelable$Creator CREATOR
+kotlinx.coroutines.internal.ThreadSafeHeap: int _size$volatile
+kotlinx.coroutines.sync.MutexImpl: java.lang.Object owner$volatile
+androidx.datastore.preferences.PreferencesProto$PreferenceMap: androidx.datastore.preferences.PreferencesProto$PreferenceMap DEFAULT_INSTANCE
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: java.lang.Object head$volatile
+androidx.datastore.preferences.PreferencesProto$Value: int DOUBLE_FIELD_NUMBER
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _next$volatile
+kotlinx.coroutines.scheduling.CoroutineScheduler: int _isTerminated$volatile
+kotlinx.coroutines.channels.BufferedChannel: long completedExpandBuffersAndPauseFlag$volatile
+androidx.datastore.preferences.PreferencesProto$Value: int STRING_SET_FIELD_NUMBER
+androidx.work.CoroutineWorker: androidx.work.WorkerParameters params
+kotlinx.coroutines.JobSupport$Finishing: java.lang.Object _exceptionsHolder$volatile
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_RESUME
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int MUTABLE_FLAG_MASK
+com.kiran.upitracker.ingestion.Hilt_NotificationEnricher: dagger.hilt.android.internal.managers.ServiceComponentManager componentManager
+kotlinx.coroutines.scheduling.WorkQueue: java.lang.Object lastScheduledTask$volatile
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _removedRef$volatile
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int memoizedSerializedSize
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: java.util.Map defaultInstanceMap
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: androidx.lifecycle.ReportFragment$LifecycleCallbacks$Companion Companion
+kotlinx.coroutines.channels.BufferedChannel: long bufferEnd$volatile
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object receiveSegment$volatile
+com.kiran.upitracker.ingestion.IngestWorker: com.kiran.upitracker.ingestion.PaymentTagNotifier paymentTagNotifier
+com.kiran.upitracker.ingestion.InboxBackfillWorker: com.kiran.upitracker.data.settings.SettingsStore settingsStore
+kotlinx.coroutines.internal.DispatchedContinuation: java.lang.Object _reusableCancellableContinuation$volatile
+androidx.work.CoroutineWorker: kotlinx.coroutines.CoroutineDispatcher coroutineContext
+kotlinx.coroutines.scheduling.CoroutineScheduler: long controlState$volatile
+androidx.compose.runtime.ParcelableSnapshotMutableLongState: android.os.Parcelable$Creator CREATOR
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: java.lang.Object nextParkedWorker
+com.kiran.upitracker.ingestion.IngestWorker: java.lang.String KEY_SENDER
+kotlinx.coroutines.flow.ReadonlyStateFlow: kotlinx.coroutines.Job job
+com.kiran.upitracker.ingestion.IngestWorker: int $stable
+kotlinx.coroutines.EventLoopImplBase$DelayedTask: java.lang.Object _heap
+com.kiran.upitracker.ingestion.IngestWorker: java.lang.String KEY_RECEIVED_AT
+androidx.datastore.preferences.PreferencesProto$Value: androidx.datastore.preferences.protobuf.Parser PARSER
+androidx.datastore.preferences.PreferencesProto$StringSet: androidx.datastore.preferences.protobuf.Internal$ProtobufList strings_
+com.kiran.upitracker.ingestion.InboxBackfillWorker: java.lang.String KEY_ERROR
+com.kiran.upitracker.ingestion.Hilt_NotificationEnricher: boolean injected
+com.kiran.upitracker.ingestion.Hilt_NotificationEnricher: java.lang.Object componentManagerLock
+com.kiran.upitracker.ingestion.InboxBackfillWorker: java.lang.String KEY_NEEDS_REVIEW
+kotlin.SafePublicationLazyImpl: java.lang.Object _value
+kotlinx.coroutines.EventLoopImplBase: java.lang.Object _delayed$volatile
+kotlinx.coroutines.internal.ConcurrentLinkedListNode: java.lang.Object _prev$volatile
+androidx.compose.runtime.snapshots.SnapshotStateList: android.os.Parcelable$Creator CREATOR
+com.kiran.upitracker.ingestion.SmsReceiver: com.kiran.upitracker.ingestion.IngestWorkScheduler workScheduler
+androidx.compose.foundation.lazy.layout.DefaultLazyKey: android.os.Parcelable$Creator CREATOR
+kotlinx.coroutines.internal.LimitedDispatcher: int runningWorkers$volatile
+androidx.datastore.preferences.PreferencesProto$PreferenceMap: androidx.datastore.preferences.protobuf.Parser PARSER
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: int _availablePermits$volatile
+androidx.datastore.preferences.protobuf.AbstractMessageLite: int memoizedHashCode
+com.kiran.upitracker.ingestion.InboxBackfillWorker: java.lang.String KEY_DAYS
+com.kiran.upitracker.ingestion.IngestWorker: int MAX_ATTEMPTS
+kotlinx.coroutines.CancelledContinuation: int _resumed$volatile
+com.kiran.upitracker.ingestion.InboxBackfillWorker: int $stable
+kotlinx.coroutines.DefaultExecutor: java.lang.Thread _thread
+androidx.datastore.preferences.PreferencesProto$Value: java.lang.Object value_
+androidx.compose.runtime.ParcelableSnapshotMutableState: android.os.Parcelable$Creator CREATOR
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Waiter waiters
+kotlinx.coroutines.flow.ChannelAsFlow: int consumed$volatile
+kotlinx.coroutines.internal.LockFreeTaskQueue: java.lang.Object _cur$volatile
+kotlinx.coroutines.channels.BufferedChannel: long receivers$volatile
+com.kiran.upitracker.app.UpiTrackerApp: androidx.hilt.work.HiltWorkerFactory workerFactory
+com.kiran.upitracker.ingestion.IngestWorker: com.kiran.upitracker.ingestion.IngestWorker$Companion Companion
+kotlinx.coroutines.CancellableContinuationImpl: int _decisionAndIndex$volatile
+kotlinx.coroutines.CancellableContinuationImpl: java.lang.Object _state$volatile
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: int indexInArray
+androidx.datastore.preferences.PreferencesProto$Value: int BYTES_FIELD_NUMBER
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: androidx.datastore.preferences.protobuf.UnknownFieldSetLite unknownFields
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _prev$volatile
+kotlinx.coroutines.scheduling.WorkQueue: int blockingTasksInBuffer$volatile
+androidx.datastore.preferences.PreferencesProto$Value: int BOOLEAN_FIELD_NUMBER
+com.kiran.upitracker.ingestion.SmsReceiver: int $stable
+kotlinx.coroutines.DefaultExecutor: int debugStatus
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: androidx.lifecycle.ProcessLifecycleOwner this$0
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object bufferEndSegment$volatile
+androidx.datastore.preferences.PreferencesProto$StringSet: androidx.datastore.preferences.PreferencesProto$StringSet DEFAULT_INSTANCE
+com.kiran.upitracker.ingestion.SmsReceiver: java.lang.String TAG
+androidx.datastore.preferences.PreferencesProto$Value: int valueCase_
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object closeHandler$volatile
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: androidx.lifecycle.ProcessLifecycleOwner this$0
+androidx.datastore.preferences.PreferencesProto$Value: androidx.datastore.preferences.PreferencesProto$Value DEFAULT_INSTANCE
+androidx.datastore.preferences.PreferencesProto$Value: int STRING_FIELD_NUMBER
+kotlinx.coroutines.internal.Segment: int cleanedAndPointers$volatile
+kotlinx.coroutines.JobSupport$Finishing: java.lang.Object _rootCause$volatile
+androidx.activity.result.ActivityResult: android.os.Parcelable$Creator CREATOR
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: java.lang.Thread thread
+kotlinx.coroutines.EventLoopImplBase: int _isCompleted$volatile
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_DESTROY
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event[] $VALUES
+androidx.datastore.preferences.PreferencesProto$Value: int LONG_FIELD_NUMBER
+kotlinx.coroutines.InvokeOnCancelling: int _invoked$volatile
+kotlinx.coroutines.JobSupport: java.lang.Object _state$volatile
+kotlinx.coroutines.android.HandlerDispatcherKt: android.view.Choreographer choreographer
+com.kiran.upitracker.ingestion.InboxBackfillWorker: com.kiran.upitracker.ingestion.InboxBackfillWorker$Companion Companion
+com.kiran.upitracker.ingestion.SmsReceiver: com.kiran.upitracker.ingestion.SmsIngestionService ingestion
+com.kiran.upitracker.ingestion.SmsReceiver: com.kiran.upitracker.ingestion.PaymentTagNotifier paymentTagNotifier
+androidx.datastore.preferences.PreferencesProto$PreferenceMap: int PREFERENCES_FIELD_NUMBER
+com.kiran.upitracker.ingestion.NotificationEnricher: kotlinx.coroutines.CoroutineScope scope
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_ANY
+com.kiran.upitracker.ingestion.SmsReceiver: kotlinx.coroutines.CoroutineScope scope
+kotlinx.coroutines.JobSupport$Finishing: int _isCompleting$volatile
+com.kiran.upitracker.ingestion.IngestWorker: com.kiran.upitracker.ingestion.SmsIngestionService ingestion
+kotlinx.coroutines.JobSupport: java.lang.Object _parentHandle$volatile
+kotlinx.coroutines.internal.LockFreeTaskQueueCore: long _state$volatile
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: int workerCtl$volatile
+androidx.concurrent.futures.AbstractResolvableFuture: java.lang.Object value
+kotlinx.coroutines.scheduling.WorkQueue: int consumerIndex$volatile
+kotlinx.coroutines.channels.BufferedChannel: long sendersAndCloseStatus$volatile
+androidx.activity.result.IntentSenderRequest: android.os.Parcelable$Creator CREATOR
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int MEMOIZED_SERIALIZED_SIZE_MASK
+androidx.datastore.preferences.PreferencesProto$Value: int INTEGER_FIELD_NUMBER
+androidx.lifecycle.Lifecycle$Event: kotlin.enums.EnumEntries $ENTRIES
+kotlinx.coroutines.UndispatchedCoroutine: boolean threadLocalIsSet
+androidx.work.ListenableWorker: boolean mUsed
+androidx.compose.runtime.snapshots.SnapshotStateSet: android.os.Parcelable$Creator CREATOR
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_CREATE
+kotlinx.coroutines.scheduling.WorkQueue: int producerIndex$volatile
+kotlinx.coroutines.sync.SemaphoreAndMutexImpl: long deqIdx$volatile
+androidx.datastore.preferences.PreferencesProto$PreferenceMap: androidx.datastore.preferences.protobuf.MapFieldLite preferences_
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_PAUSE
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.unit.Density getDensity()
+androidx.datastore.preferences.protobuf.ExtensionRegistryLite$LazyExtensionMode: androidx.datastore.preferences.protobuf.ExtensionRegistryLite$LazyExtensionMode valueOf(java.lang.String)
+androidx.core.app.RemoteActionCompatParcelizer: androidx.core.app.RemoteActionCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.compose.ui.window.Api21Impl: int getMaxDialogHeightExcludingSystemBarInsets(android.view.Window)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.input.TextInputService getTextInputService()
+androidx.compose.animation.core.AnimationEndReason: androidx.compose.animation.core.AnimationEndReason[] values()
+androidx.work.ListenableWorker: androidx.work.Data getInputData()
+androidx.compose.ui.window.PopupLayout: android.view.WindowManager$LayoutParams getParams$androidx_compose_ui_ui()
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+androidx.compose.ui.unit.LayoutDirection: androidx.compose.ui.unit.LayoutDirection[] values()
+androidx.compose.ui.graphics.layer.view.DrawChildContainer: int getChildCount()
+androidx.core.view.WindowInsetsCompat$Impl: java.util.List getBoundingRects(int)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void endRearDisplaySession()
+androidx.compose.ui.input.pointer.PointerClassification: androidx.compose.ui.input.pointer.PointerClassification[] values()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.draganddrop.DragAndDropManager getDragAndDropManager()
+androidx.graphics.path.PathIteratorPreApi34Impl: void destroyInternalPathIterator(long)
+androidx.datastore.preferences.protobuf.FieldType$Collection: androidx.datastore.preferences.protobuf.FieldType$Collection[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: void setDisplayShape(androidx.core.view.DisplayShapeCompat)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean isTypeVisible(int)
+androidx.compose.ui.platform.AbstractComposeView: void setAutoClearFocusBehavior-17tfJxM(int)
+androidx.compose.material3.SwipeToDismissBoxValue: androidx.compose.material3.SwipeToDismissBoxValue valueOf(java.lang.String)
+androidx.lifecycle.ProcessLifecycleInitializer: ProcessLifecycleInitializer()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.modifier.ModifierLocalManager getModifierLocalManager()
+androidx.compose.ui.platform.AndroidComposeView: android.view.View getView()
+androidx.compose.runtime.collection.MutableVectorKt: void throwNegativeIndexException(int)
+androidx.core.view.WindowInsetsCompat$Impl28: int hashCode()
+androidx.compose.ui.graphics.WrapperVerificationHelperMethods: void setBlendMode-GB0RdKg(android.graphics.Paint,int)
+androidx.compose.ui.platform.ComposeView: boolean getShouldCreateCompositionOnAttachedToWindow()
+androidx.work.DirectExecutor: androidx.work.DirectExecutor valueOf(java.lang.String)
+androidx.compose.ui.text.AnnotationType: androidx.compose.ui.text.AnnotationType[] values()
+androidx.compose.foundation.layout.LayoutOrientation: androidx.compose.foundation.layout.LayoutOrientation[] values()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPreDestroyed(android.app.Activity)
+androidx.work.OverwritingInputMerger: OverwritingInputMerger()
+androidx.compose.ui.window.PopupLayout: void setTestTag(java.lang.String)
+androidx.compose.runtime.PreconditionsKt: void throwIllegalStateException(java.lang.String)
+androidx.work.NetworkType: androidx.work.NetworkType valueOf(java.lang.String)
+androidx.room.Transactor$SQLiteTransactionType: androidx.room.Transactor$SQLiteTransactionType valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl30: androidx.core.graphics.Insets getInsetsIgnoringVisibility(int)
+androidx.core.view.ViewCompat$Api21Impl$1: ViewCompat$Api21Impl$1(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+androidx.compose.ui.state.ToggleableState: androidx.compose.ui.state.ToggleableState[] values()
+androidx.compose.ui.platform.AndroidComposeView: void getAndroidViewsHandler$androidx_compose_ui_ui$annotations()
+androidx.work.ListenableWorker: java.util.concurrent.Executor getBackgroundExecutor()
+com.kiran.upitracker.parsing.banks.KotakBankParser: KotakBankParser()
+androidx.compose.ui.window.PopupLayout: void getParams$androidx_compose_ui_ui$annotations()
+androidx.compose.runtime.PausedCompositionState: androidx.compose.runtime.PausedCompositionState[] values()
+androidx.compose.ui.window.PopupLayout: kotlin.jvm.functions.Function2 getContent()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsetsForType(int,boolean)
+androidx.core.view.WindowInsetsCompat$Impl20: void copyRootViewBounds(android.view.View)
+androidx.compose.foundation.internal.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl31: WindowInsetsCompat$Impl31(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl31)
+androidx.compose.ui.text.style.ResolvedTextDirection: androidx.compose.ui.text.style.ResolvedTextDirection valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+androidx.compose.ui.text.AnnotationType: androidx.compose.ui.text.AnnotationType valueOf(java.lang.String)
+androidx.compose.ui.platform.Api35Impl: void setContentSensitivity(android.view.View,boolean)
+androidx.compose.ui.platform.Api21Impl: void calculateMatrixToWindow-qGEkDyk(android.view.View,float[],float[],int[])
+androidx.compose.foundation.internal.InlineClassHelperKt: void throwIndexOutOfBoundsException(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: void setAccessibilityEventBatchIntervalMillis(long)
+androidx.compose.ui.platform.TextToolbarStatus: androidx.compose.ui.platform.TextToolbarStatus[] values()
+androidx.compose.ui.platform.AndroidViewsHandler: java.util.HashMap getLayoutNodeToHolder()
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.unit.LayoutDirection getParentLayoutDirection()
+androidx.core.view.insets.ProtectionLayout: androidx.core.view.insets.SystemBarStateMonitor getOrInstallSystemBarStateMonitor()
+androidx.work.BackoffPolicy: androidx.work.BackoffPolicy[] values()
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+androidx.compose.ui.graphics.AndroidPath_androidKt: void throwIllegalStateException(java.lang.String)
+androidx.compose.ui.window.SecureFlagPolicy: androidx.compose.ui.window.SecureFlagPolicy[] values()
+androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicMinMax: androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicMinMax[] values()
+androidx.compose.ui.input.pointer.PointerClassification: androidx.compose.ui.input.pointer.PointerClassification valueOf(java.lang.String)
+androidx.work.CoroutineWorker: com.google.common.util.concurrent.ListenableFuture startWork()
+androidx.compose.ui.window.DialogApi31Impl: void setBlurBehindRadius(android.view.Window,int)
+androidx.compose.ui.unit.LayoutDirection: androidx.compose.ui.unit.LayoutDirection valueOf(java.lang.String)
+androidx.window.layout.adapter.extensions.MulticastConsumer: void accept(androidx.window.extensions.layout.WindowLayoutInfo)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+androidx.core.view.WindowInsetsCompat$Impl: void setRootViewData(androidx.core.graphics.Insets)
+androidx.compose.ui.window.Api30Impl: void setFitInsetsSides(android.view.WindowManager$LayoutParams,int)
+androidx.core.view.WindowInsetsCompat$Impl30: androidx.core.graphics.Insets getInsets(int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.font.Font$ResourceLoader getFontLoader()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.UiMediaScope getUiMediaScope()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: ProcessLifecycleOwner$attach$1$onActivityPreCreated$1(androidx.lifecycle.ProcessLifecycleOwner)
+androidx.compose.foundation.text.selection.SelectionHandleAnchor: androidx.compose.foundation.text.selection.SelectionHandleAnchor valueOf(java.lang.String)
+androidx.work.CoroutineWorker: void getCoroutineContext$annotations()
+androidx.core.view.ViewCompat$Api21Impl: void callCompatInsetAnimationCallback(android.view.WindowInsets,android.view.View)
+androidx.compose.ui.text.internal.InlineClassHelperKt: java.lang.Void throwIllegalStateExceptionForNullCheck(java.lang.String)
+androidx.compose.material3.internal.InputPhase: androidx.compose.material3.internal.InputPhase valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.core.view.WindowInsetsCompat$Impl35: WindowInsetsCompat$Impl35(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.compose.runtime.collection.MutableVectorKt: void throwOutOfRangeException(int,int)
+androidx.window.layout.adapter.sidecar.SidecarCompat$TranslatingCallback: void onWindowLayoutChanged(android.os.IBinder,androidx.window.sidecar.SidecarWindowLayoutInfo)
+com.kiran.upitracker.ingestion.NotificationEnrichmentProcessor: NotificationEnrichmentProcessor(com.kiran.upitracker.data.db.dao.TransactionDao,com.kiran.upitracker.domain.Categorizer)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityResumed(android.app.Activity)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.TaskDispatchers getTaskDispatchers()
+android.support.v4.app.RemoteActionCompatParcelizer: void write(androidx.core.app.RemoteActionCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.compose.animation.core.PreconditionsKt: void throwIllegalStateException(java.lang.String)
+com.kiran.upitracker.ingestion.SmsReceiver: SmsReceiver()
+androidx.compose.ui.focus.CustomDestinationResult: androidx.compose.ui.focus.CustomDestinationResult valueOf(java.lang.String)
+android.support.v4.graphics.drawable.IconCompatParcelizer: void write(androidx.core.graphics.drawable.IconCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.compose.ui.platform.AndroidComposeView: void setPlayNavigationSoundEffect$androidx_compose_ui_ui(kotlin.jvm.functions.Function2)
+androidx.compose.ui.graphics.layer.ViewLayer: void setInvalidated(boolean)
+com.kiran.upitracker.ui.components.MainTab: com.kiran.upitracker.ui.components.MainTab[] values()
+androidx.work.ListenableWorker: boolean isUsed()
+androidx.lifecycle.LegacySavedStateHandleController$OnRecreation: LegacySavedStateHandleController$OnRecreation()
+androidx.compose.ui.node.LayoutNode: java.lang.String exceptionMessageForParentingOrOwnership(androidx.compose.ui.node.LayoutNode)
+androidx.datastore.preferences.protobuf.WireFormat$JavaType: androidx.datastore.preferences.protobuf.WireFormat$JavaType[] values()
+android.support.v4.graphics.drawable.IconCompatParcelizer: IconCompatParcelizer()
+androidx.compose.ui.platform.AndroidComposeView: void setOnReadyForComposition(kotlin.jvm.functions.Function1)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.autofill.AndroidAutofill getAutofill()
+androidx.room.Transactor$SQLiteTransactionType: androidx.room.Transactor$SQLiteTransactionType[] values()
+androidx.core.view.WindowInsetsCompat$Impl29: void setStableInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void initTypeBoundingRects(androidx.core.view.WindowInsetsCompat)
+androidx.compose.animation.EnterExitState: androidx.compose.animation.EnterExitState[] values()
+androidx.window.area.reflectionguard.ExtensionWindowAreaStatusRequirements: int getWindowAreaStatus()
+androidx.compose.runtime.PausedCompositionState: androidx.compose.runtime.PausedCompositionState valueOf(java.lang.String)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void addRearDisplayStatusListener(androidx.window.extensions.core.util.function.Consumer)
+kotlin.LazyThreadSafetyMode: kotlin.LazyThreadSafetyMode[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemGestureInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl29)
+androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackName: androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackName valueOf(java.lang.String)
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.unit.IntSize getPopupContentSize-bOM6tXw()
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType valueOf(java.lang.String)
+androidx.work.ListenableWorker: boolean isStopped()
+kotlinx.coroutines.channels.BufferOverflow: kotlinx.coroutines.channels.BufferOverflow[] values()
+androidx.work.OutOfQuotaPolicy: androidx.work.OutOfQuotaPolicy valueOf(java.lang.String)
+kotlin.LazyThreadSafetyMode: kotlin.LazyThreadSafetyMode valueOf(java.lang.String)
+androidx.navigation.compose.BackStackEntryIdViewModel: BackStackEntryIdViewModel(androidx.lifecycle.SavedStateHandle)
+com.kiran.upitracker.parsing.banks.HdfcBankParser: HdfcBankParser()
+androidx.compose.ui.contentcapture.AndroidContentCaptureManager$TranslateStatus: androidx.compose.ui.contentcapture.AndroidContentCaptureManager$TranslateStatus[] values()
+com.kiran.upitracker.parsing.banks.SbiBankParser: SbiBankParser()
+androidx.compose.ui.platform.AndroidComposeView: void getFontLoader$annotations()
+androidx.core.view.WindowInsetsCompat$Impl: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.WindowInsetsCompat$Impl20: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+androidx.work.ListenableWorker: android.net.Network getNetwork()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.input.indirect.IndirectPointerEventPrimaryDirectionalMotionAxis getPrimaryDirectionalMotionAxisOverride-dqNNBbU$androidx_compose_ui_ui()
+androidx.compose.foundation.gestures.IndirectPointerInputDragCycleDetector$DragDetectionState$AwaitDown$AwaitTouchSlop: androidx.compose.foundation.gestures.IndirectPointerInputDragCycleDetector$DragDetectionState$AwaitDown$AwaitTouchSlop valueOf(java.lang.String)
+androidx.core.app.CoreComponentFactory: CoreComponentFactory()
+androidx.work.ListenableWorker: androidx.work.impl.utils.taskexecutor.TaskExecutor getTaskExecutor()
+androidx.core.view.WindowInsetsCompat$Impl: void setTypeBoundingRectsMap(android.graphics.Rect[][])
+androidx.compose.foundation.text.selection.SelectionHandleAnchor: androidx.compose.foundation.text.selection.SelectionHandleAnchor[] values()
+androidx.compose.runtime.InvalidationResult: androidx.compose.runtime.InvalidationResult valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.view.WindowInsetsCompat inset(int,int,int,int)
+androidx.core.view.WindowInsetsCompat$TypeImpl34: int toPlatformType(int)
+androidx.compose.ui.platform.AbstractComposeView: boolean getShouldCreateCompositionOnAttachedToWindow()
+androidx.compose.ui.platform.AndroidComposeView: boolean getComposeViewContextIncrementedDuringInit$androidx_compose_ui_ui()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getVisibleInsets(android.view.View)
+com.kiran.upitracker.ingestion.IngestionLogStore: IngestionLogStore()
+kotlinx.coroutines.android.AndroidExceptionPreHandler: AndroidExceptionPreHandler()
+androidx.core.view.WindowInsetsCompat$Impl28: boolean equals(java.lang.Object)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: WindowInsetsCompat$BuilderImpl20(androidx.core.view.WindowInsetsCompat)
+com.kiran.upitracker.data.repo.TransactionRepository: TransactionRepository(com.kiran.upitracker.data.db.dao.TransactionDao)
+com.kiran.upitracker.ingestion.PaymentTagNotifier: PaymentTagNotifier(android.content.Context,com.kiran.upitracker.data.db.dao.TransactionDao)
+androidx.work.ListenableWorker: java.util.Set getTags()
+com.kiran.upitracker.data.repo.RawMessageRepository: RawMessageRepository(com.kiran.upitracker.data.db.AppDatabase,com.kiran.upitracker.data.db.dao.RawMessageDao,com.kiran.upitracker.data.db.dao.TransactionDao,com.kiran.upitracker.domain.Categorizer)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.graphics.GraphicsContext getGraphicsContext()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityStarted(android.app.Activity)
+androidx.compose.runtime.composer.linkbuffer.changelist.ComposerChangeListWriterAddressMode: androidx.compose.runtime.composer.linkbuffer.changelist.ComposerChangeListWriterAddressMode valueOf(java.lang.String)
+androidx.lifecycle.Lifecycle$State: androidx.lifecycle.Lifecycle$State valueOf(java.lang.String)
+androidx.compose.material3.SwipeToDismissBoxValue: androidx.compose.material3.SwipeToDismissBoxValue[] values()
+androidx.work.ExistingWorkPolicy: androidx.work.ExistingWorkPolicy valueOf(java.lang.String)
+androidx.core.app.NotificationCompat$BubbleMetadata$Api30Impl: android.app.Notification$BubbleMetadata toPlatform(androidx.core.app.NotificationCompat$BubbleMetadata)
+androidx.compose.ui.node.LookaheadPassDelegate$PlacedState: androidx.compose.ui.node.LookaheadPassDelegate$PlacedState[] values()
+com.kiran.upitracker.domain.usecase.GetCategoryBreakdownUseCase: GetCategoryBreakdownUseCase(com.kiran.upitracker.data.repo.TransactionRepository,com.kiran.upitracker.data.repo.MetadataRepository)
+androidx.compose.ui.graphics.WrapperVerificationHelperMethods: long getColor-vNxB06k(android.graphics.Paint)
+androidx.compose.foundation.layout.FlowLayoutOverflow$OverflowType: androidx.compose.foundation.layout.FlowLayoutOverflow$OverflowType[] values()
+androidx.compose.material3.SnackbarResult: androidx.compose.material3.SnackbarResult[] values()
+androidx.work.impl.WorkDatabase: WorkDatabase()
+androidx.core.view.WindowInsetsCompat$Impl35: java.util.List getBoundingRects(int)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: ProcessLifecycleOwner$attach$1(androidx.lifecycle.ProcessLifecycleOwner)
+androidx.room.RoomDatabase$JournalMode: androidx.room.RoomDatabase$JournalMode[] values()
+androidx.compose.ui.window.SecureFlagPolicy: androidx.compose.ui.window.SecureFlagPolicy valueOf(java.lang.String)
+androidx.work.ListenableWorker: void setUsed()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: void setSystemWindowInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl35: void initTypeBoundingRectsMaps()
+com.kiran.upitracker.data.db.AppDatabase_Impl: AppDatabase_Impl()
+androidx.compose.ui.platform.TextToolbarStatus: androidx.compose.ui.platform.TextToolbarStatus valueOf(java.lang.String)
+androidx.datastore.preferences.protobuf.ProtoSyntax: androidx.datastore.preferences.protobuf.ProtoSyntax[] values()
+androidx.compose.ui.window.Api30Impl: void setFitInsetsTypes(android.view.WindowManager$LayoutParams,int)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.view.WindowInsetsCompat inset(int,int,int,int)
+androidx.work.WorkInfo$State: androidx.work.WorkInfo$State[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: java.util.List getBoundingRects(android.graphics.Rect[][],int)
+androidx.activity.EdgeToEdgeApi35: void setUp(androidx.activity.SystemBarStyle,androidx.activity.SystemBarStyle,android.view.Window,android.view.View,boolean,boolean)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.OutOfFrameExecutor getOutOfFrameExecutor()
+androidx.compose.runtime.Recomposer$State: androidx.compose.runtime.Recomposer$State valueOf(java.lang.String)
+androidx.compose.ui.graphics.layer.ViewLayer: boolean getCanUseCompositingLayer$androidx_compose_ui_ui_graphics()
+androidx.datastore.preferences.protobuf.WireFormat$JavaType: androidx.datastore.preferences.protobuf.WireFormat$JavaType valueOf(java.lang.String)
+androidx.work.ListenableWorker: com.google.common.util.concurrent.ListenableFuture setForegroundAsync(androidx.work.ForegroundInfo)
+androidx.compose.foundation.text.selection.SelectedTextType: androidx.compose.foundation.text.selection.SelectedTextType[] values()
+androidx.compose.ui.text.style.ResolvedTextDirection: androidx.compose.ui.text.style.ResolvedTextDirection[] values()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void addRearDisplayPresentationStatusListener(androidx.window.extensions.core.util.function.Consumer)
+androidx.lifecycle.viewmodel.ViewModelStoreProvider$StateHolder: ViewModelStoreProvider$StateHolder()
+androidx.core.view.WindowInsetsCompat$Impl34: WindowInsetsCompat$Impl34(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.compose.ui.text.input.TextInputServiceAndroid$TextInputCommand: androidx.compose.ui.text.input.TextInputServiceAndroid$TextInputCommand valueOf(java.lang.String)
+com.kiran.upitracker.ingestion.InboxBackfillWorker: InboxBackfillWorker(android.content.Context,androidx.work.WorkerParameters,com.kiran.upitracker.ingestion.BackfillProcessor,com.kiran.upitracker.data.settings.SettingsStore)
+androidx.core.view.WindowInsetsCompat$Impl: void setOverriddenInsets(androidx.core.graphics.Insets[])
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void applyInsetTypes()
+com.kiran.upitracker.ingestion.SmsReceiver: com.kiran.upitracker.ingestion.IngestWorkScheduler getWorkScheduler()
+androidx.core.view.WindowInsetsCompat$Impl: boolean isRound()
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl28)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityStopped(android.app.Activity)
+androidx.compose.ui.platform.AndroidComposeView: void setDensity(androidx.compose.ui.unit.Density)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.draganddrop.AndroidDragAndDropManager getDragAndDropManager()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: WindowInsetsCompat$BuilderImpl20()
+com.kiran.upitracker.ui.screens.activity.ActivityViewModel: ActivityViewModel(com.kiran.upitracker.data.repo.TransactionRepository,com.kiran.upitracker.data.repo.RawMessageRepository)
+androidx.emoji2.text.EmojiCompatInitializer: EmojiCompatInitializer()
+com.kiran.upitracker.parsing.DefaultParserRegistry: DefaultParserRegistry(java.util.Set,com.kiran.upitracker.parsing.GenericUpiParser)
+androidx.compose.ui.platform.Api24Impl: android.view.PointerIcon toAndroidPointerIcon(android.content.Context,androidx.compose.ui.input.pointer.PointerIcon)
+androidx.compose.ui.platform.AbstractComposeView: void setPreviousAttachedWindowToken(android.os.IBinder)
+androidx.core.view.WindowInsetsCompat$Impl20: void setOverriddenInsets(androidx.core.graphics.Insets[])
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.LayoutNodeDrawScope getSharedDrawScope()
+com.kiran.upitracker.domain.model.RawStatus: com.kiran.upitracker.domain.model.RawStatus valueOf(java.lang.String)
+androidx.activity.EdgeToEdgeApi28: void adjustLayoutInDisplayCutoutMode(android.view.Window)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean isRound()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemGestureInsets()
+androidx.core.view.ViewCompat$Api29Impl: android.view.View$AccessibilityDelegate getAccessibilityDelegate(android.view.View)
+androidx.graphics.path.PathIteratorPreApi34Impl: int internalPathIteratorPeek(long)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.ViewConfiguration getViewConfiguration()
+androidx.core.app.RemoteActionCompatParcelizer: RemoteActionCompatParcelizer()
+androidx.compose.ui.platform.AndroidComposeView: boolean getShowLayoutBounds()
+androidx.core.view.WindowInsetsCompat$Impl35: WindowInsetsCompat$Impl35(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl35)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.SoftwareKeyboardController getSoftwareKeyboardController()
+androidx.compose.ui.graphics.layer.ViewLayer: android.view.View getOwnerView()
+androidx.compose.foundation.text.Handle: androidx.compose.foundation.text.Handle valueOf(java.lang.String)
+com.kiran.upitracker.ingestion.Hilt_NotificationEnricher: dagger.hilt.android.internal.managers.ServiceComponentManager componentManager()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+androidx.compose.foundation.layout.IntrinsicSize: androidx.compose.foundation.layout.IntrinsicSize valueOf(java.lang.String)
+androidx.window.layout.adapter.sidecar.SidecarCompat$TranslatingCallback: void onDeviceStateChanged(androidx.window.sidecar.SidecarDeviceState)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.input.InputModeManager getInputModeManager()
+com.kiran.upitracker.data.repo.MetadataRepository: MetadataRepository(com.kiran.upitracker.data.db.AppDatabase,com.kiran.upitracker.data.db.dao.CategoryDao,com.kiran.upitracker.data.db.dao.MerchantRuleDao,com.kiran.upitracker.data.db.dao.BankSenderDao,com.kiran.upitracker.data.db.dao.TransactionDao,com.kiran.upitracker.data.db.dao.RawMessageDao,com.kiran.upitracker.data.settings.SettingsStore,com.kiran.upitracker.data.db.dao.MonthlyPlanDao)
+androidx.core.view.WindowInsetsCompat$BuilderImpl31: WindowInsetsCompat$BuilderImpl31()
+com.kiran.upitracker.ingestion.DefaultSmsIngestionService: DefaultSmsIngestionService(com.kiran.upitracker.data.db.AppDatabase,com.kiran.upitracker.data.db.dao.TransactionDao,com.kiran.upitracker.data.db.dao.RawMessageDao,com.kiran.upitracker.parsing.BankSenderFilter,com.kiran.upitracker.parsing.MessageClassifier,com.kiran.upitracker.parsing.ParserRegistry,com.kiran.upitracker.domain.DuplicateResolver,com.kiran.upitracker.domain.Categorizer,com.kiran.upitracker.data.settings.SettingsStore,com.kiran.upitracker.ingestion.IngestionLogStore)
+androidx.work.impl.foreground.SystemForegroundService: SystemForegroundService()
+androidx.compose.ui.platform.AndroidComposeView: android.view.View findViewByAccessibilityIdTraversal(int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setTappableElementInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+androidx.core.view.WindowInsetsCompat$Impl: java.util.List getBoundingRectsIgnoringVisibility(int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: android.view.WindowInsets createWindowInsetsInstance()
+androidx.core.view.WindowInsetsCompat$Impl20: void setTypeBoundingRectsMap(android.graphics.Rect[][])
+androidx.compose.ui.platform.ComposeView: void setContent(kotlin.jvm.functions.Function2)
+androidx.core.view.WindowInsetsCompat$Impl: WindowInsetsCompat$Impl(androidx.core.view.WindowInsetsCompat)
+androidx.compose.foundation.layout.LayoutOrientation: androidx.compose.foundation.layout.LayoutOrientation valueOf(java.lang.String)
+androidx.compose.ui.platform.Api35Impl: void setRequestedFrameRate(android.view.View,float)
+androidx.core.view.WindowInsetsCompat$BuilderImpl36: WindowInsetsCompat$BuilderImpl36(androidx.core.view.WindowInsetsCompat)
+com.kiran.upitracker.domain.model.Source: com.kiran.upitracker.domain.model.Source[] values()
+com.kiran.upitracker.ingestion.SmsReceiver: com.kiran.upitracker.ingestion.SmsIngestionService getIngestion()
+androidx.compose.material3.SnackbarDuration: androidx.compose.material3.SnackbarDuration valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: void copyRootViewBounds(android.view.View)
+com.kiran.upitracker.ingestion.SmsReceiver: void setWorkScheduler(com.kiran.upitracker.ingestion.IngestWorkScheduler)
+androidx.graphics.path.PathIteratorPreApi34Impl: int internalPathIteratorSize(long)
+com.kiran.upitracker.ingestion.NotificationEnricher: void onDestroy()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getInsets(int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.UriHandler getUriHandler()
+androidx.compose.ui.node.TraversableNode$Companion$TraverseDescendantsAction: androidx.compose.ui.node.TraversableNode$Companion$TraverseDescendantsAction valueOf(java.lang.String)
+androidx.compose.ui.platform.AbstractComposeView: boolean getShowLayoutBounds()
+androidx.compose.ui.platform.AbstractComposeView: androidx.compose.ui.platform.ComposeViewContext getComposeViewContext$androidx_compose_ui_ui()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.SoundEffect getSoundEffect()
+androidx.compose.material3.ripple.RippleHostView: void setRippleState$lambda$1(androidx.compose.material3.ripple.RippleHostView)
+androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicWidthHeight: androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicWidthHeight valueOf(java.lang.String)
+com.kiran.upitracker.domain.DefaultDuplicateResolver: DefaultDuplicateResolver(com.kiran.upitracker.data.db.dao.TransactionDao)
+com.kiran.upitracker.ui.screens.today.TodayViewModel: TodayViewModel(com.kiran.upitracker.domain.usecase.GetTodaySummaryUseCase,com.kiran.upitracker.domain.usecase.GetMonthlyBudgetOverviewUseCase,com.kiran.upitracker.data.repo.MonthlyPlanRepository,com.kiran.upitracker.data.repo.MetadataRepository,com.kiran.upitracker.data.repo.TransactionRepository)
+com.kiran.upitracker.ingestion.InboxBackfillWorker: boolean doWork$lambda$0(com.kiran.upitracker.ingestion.InboxBackfillWorker)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl()
+androidx.compose.ui.graphics.Path$Direction: androidx.compose.ui.graphics.Path$Direction[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl35: void setInsets(int,androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: void setStableInsets(androidx.core.graphics.Insets)
+androidx.compose.ui.platform.AbstractComposeView: void getDisposeViewCompositionStrategy$annotations()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setStableInsets(androidx.core.graphics.Insets)
+androidx.activity.ComponentActivity: void setContentView(android.view.View)
+androidx.compose.ui.text.internal.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.hapticfeedback.HapticFeedback getHapticFeedBack()
+com.kiran.upitracker.domain.usecase.GetMonthlyBudgetOverviewUseCase: GetMonthlyBudgetOverviewUseCase(com.kiran.upitracker.data.repo.MonthlyPlanRepository,com.kiran.upitracker.data.repo.TransactionRepository)
+androidx.compose.ui.platform.Api36_1Impl: void dispatchOnScrollChanged(android.view.ViewTreeObserver)
+androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicWidthHeight: androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicWidthHeight[] values()
+androidx.compose.ui.platform.AndroidComposeView: void setShowLayoutBounds(boolean)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.input.TextInputServiceAndroid getLegacyTextInputServiceAndroid()
+androidx.core.view.WindowInsetsCompat$Impl34: androidx.core.graphics.Insets getInsetsIgnoringVisibility(int)
+androidx.core.view.WindowInsetsCompat$Impl: boolean isConsumed()
+androidx.compose.foundation.text.KeyCommand: androidx.compose.foundation.text.KeyCommand valueOf(java.lang.String)
+kotlinx.coroutines.selects.TrySelectDetailedResult: kotlinx.coroutines.selects.TrySelectDetailedResult valueOf(java.lang.String)
+androidx.datastore.preferences.protobuf.FieldType: androidx.datastore.preferences.protobuf.FieldType valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.WindowInfo getWindowInfo()
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event valueOf(java.lang.String)
+androidx.compose.foundation.layout.internal.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.window.PopupPositionProvider getPositionProvider()
+androidx.compose.ui.platform.AndroidComposeView: kotlin.jvm.functions.Function2 getPlayNavigationSoundEffect$androidx_compose_ui_ui()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void removeRearDisplayStatusListener(androidx.window.extensions.core.util.function.Consumer)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivitySaveInstanceState(android.app.Activity,android.os.Bundle)
+kotlin.text.RegexOption: kotlin.text.RegexOption valueOf(java.lang.String)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void registerIn(android.app.Activity)
+androidx.compose.ui.platform.AndroidComposeView: void setFrameEndScheduler$androidx_compose_ui_ui(androidx.compose.ui.platform.LifecycleRetainedValuesStoreOwner$FrameEndScheduler)
+androidx.compose.ui.platform.Api29Impl: void disallowForceDark(android.view.View)
+com.kiran.upitracker.ingestion.Hilt_NotificationEnricher: java.lang.Object generatedComponent()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getTappableElementInsets()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.unit.LayoutDirection getLayoutDirection()
+androidx.work.ListenableWorker: int getStopReason()
+androidx.compose.ui.unit.ConstraintsKt: java.lang.Void throwInvalidConstraintsSizeException(int)
+androidx.compose.animation.core.PreconditionsKt: void throwIllegalArgumentException(java.lang.String)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityPaused(android.app.Activity)
+androidx.compose.ui.window.Api28Impl: void setLayoutInDisplayCutout(android.view.WindowManager$LayoutParams)
+androidx.compose.ui.platform.AndroidComposeView: void getPlayNavigationSoundEffect$androidx_compose_ui_ui$annotations()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.intl.LocaleList getLocaleList()
+androidx.compose.ui.platform.AndroidComposeView: void getPrimaryDirectionalMotionAxisOverride-dqNNBbU$androidx_compose_ui_ui$annotations()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getStableInsets()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: androidx.window.extensions.area.ExtensionWindowAreaPresentation getRearDisplayPresentation()
+androidx.compose.ui.platform.AndroidComposeView: androidx.collection.MutableIntObjectMap getLayoutNodes()
+androidx.compose.animation.core.MutatePriority: androidx.compose.animation.core.MutatePriority valueOf(java.lang.String)
+androidx.compose.foundation.text.HandleState: androidx.compose.foundation.text.HandleState valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getTappableElementInsets()
+kotlin.DeprecationLevel: kotlin.DeprecationLevel[] values()
+androidx.compose.ui.platform.AndroidComposeView: android.content.res.Configuration getConfiguration()
+androidx.core.view.insets.ProtectionLayout: void setProtections(java.util.List)
+androidx.compose.ui.platform.AbstractComposeView: void getShowLayoutBounds$annotations()
+androidx.work.impl.background.systemalarm.RescheduleReceiver: RescheduleReceiver()
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+androidx.compose.ui.platform.AndroidComposeView: void getRoot$annotations()
+androidx.compose.ui.text.font.FontWeightAdjustmentHelperApi31: int fontWeightAdjustment(android.content.Context)
+androidx.core.view.WindowInsetsCompat$Impl: void initDisplayShape(android.view.View)
+androidx.compose.ui.platform.actionmodecallback.MenuItemOption: androidx.compose.ui.platform.actionmodecallback.MenuItemOption valueOf(java.lang.String)
+androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback: void onWindowLayoutChanged(android.os.IBinder,androidx.window.sidecar.SidecarWindowLayoutInfo)
+kotlin.time.DurationUnit: kotlin.time.DurationUnit valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AccessibilityManager getAccessibilityManager()
+androidx.core.graphics.drawable.IconCompatParcelizer: void write(androidx.core.graphics.drawable.IconCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.compose.runtime.composer.linkbuffer.changelist.ComposerChangeListWriterAddressMode: androidx.compose.runtime.composer.linkbuffer.changelist.ComposerChangeListWriterAddressMode[] values()
+kotlinx.coroutines.channels.BufferOverflow: kotlinx.coroutines.channels.BufferOverflow valueOf(java.lang.String)
+androidx.datastore.preferences.protobuf.CodedInputStream$VarintExperiment: androidx.datastore.preferences.protobuf.CodedInputStream$VarintExperiment valueOf(java.lang.String)
+androidx.compose.ui.contentcapture.AndroidContentCaptureManager$TranslateStatus: androidx.compose.ui.contentcapture.AndroidContentCaptureManager$TranslateStatus valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: void setLocaleList(androidx.compose.ui.text.intl.LocaleList)
+androidx.compose.ui.platform.AndroidComposeView: void getWindowInfo$annotations()
+androidx.datastore.preferences.protobuf.FieldType: androidx.datastore.preferences.protobuf.FieldType[] values()
+androidx.window.area.reflectionguard.ExtensionWindowAreaPresentationRequirements: android.content.Context getPresentationContext()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: void onActivityPostStarted(android.app.Activity)
+androidx.core.view.WindowInsetsCompat$Impl34: WindowInsetsCompat$Impl34(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl34)
+androidx.compose.foundation.text.Handle: androidx.compose.foundation.text.Handle[] values()
+androidx.compose.ui.internal.InlineClassHelperKt: java.lang.Void throwIllegalStateExceptionForNullCheck(java.lang.String)
+androidx.compose.ui.node.Invalidation: androidx.compose.ui.node.Invalidation[] values()
+androidx.compose.ui.autofill.AutofillType: androidx.compose.ui.autofill.AutofillType[] values()
+androidx.compose.ui.platform.AndroidComposeView: void setLayoutDirection(androidx.compose.ui.unit.LayoutDirection)
+androidx.compose.ui.window.PopupLayout: android.view.View getComposeView$androidx_compose_ui_ui()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void removeRearDisplayPresentationStatusListener(androidx.window.extensions.core.util.function.Consumer)
+com.kiran.upitracker.ui.screens.settings.SettingsViewModel: SettingsViewModel(com.kiran.upitracker.data.settings.SettingsStore,com.kiran.upitracker.data.repo.MetadataRepository,com.kiran.upitracker.ingestion.BackfillScheduler,com.kiran.upitracker.export.CsvExporter,com.kiran.upitracker.ingestion.IngestionLogStore)
+com.kiran.upitracker.data.settings.DataStoreSettingsStore: DataStoreSettingsStore(android.content.Context)
+androidx.compose.runtime.ComposerKt: void composeImmediateRuntimeError(java.lang.String)
+androidx.work.impl.background.systemjob.SystemJobService: SystemJobService()
+androidx.compose.ui.unit.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+androidx.compose.ui.window.PopupApi31Impl: void setBlurBehindRadius(android.view.WindowManager$LayoutParams,int)
+androidx.compose.ui.contentcapture.ContentCaptureEventType: androidx.compose.ui.contentcapture.ContentCaptureEventType[] values()
+androidx.compose.foundation.layout.IntrinsicSize: androidx.compose.foundation.layout.IntrinsicSize[] values()
+androidx.compose.runtime.Recomposer$State: androidx.compose.runtime.Recomposer$State[] values()
+androidx.compose.ui.platform.AndroidComposeView: void setComposeViewContextIncrementedDuringInit$androidx_compose_ui_ui(boolean)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean equals(java.lang.Object)
+com.kiran.upitracker.export.CsvExporter: CsvExporter(android.content.Context,com.kiran.upitracker.data.repo.TransactionRepository,com.kiran.upitracker.data.repo.MetadataRepository)
+androidx.compose.runtime.collection.MutableVectorKt: void throwReversedIndicesException(int,int)
+androidx.compose.ui.graphics.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+androidx.compose.animation.core.AnimationEndReason: androidx.compose.animation.core.AnimationEndReason valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemGestureInsets(androidx.core.graphics.Insets)
+com.kiran.upitracker.parsing.banks.AxisBankParser: AxisBankParser()
+androidx.core.app.RemoteActionCompatParcelizer: void write(androidx.core.app.RemoteActionCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.compose.ui.platform.AbstractComposeView: void setComposeViewContext$androidx_compose_ui_ui(androidx.compose.ui.platform.ComposeViewContext)
+androidx.core.view.WindowInsetsCompat$Impl: boolean equals(java.lang.Object)
+com.kiran.upitracker.domain.usecase.InsightRange: com.kiran.upitracker.domain.usecase.InsightRange valueOf(java.lang.String)
+androidx.compose.ui.window.PopupLayout: boolean getShouldCreateCompositionOnAttachedToWindow()
+androidx.compose.ui.window.PopupLayout: boolean getCanCalculatePosition()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityStopped(android.app.Activity)
+androidx.compose.ui.platform.Api30Impl: boolean isShowingLayoutBounds(android.view.View)
+androidx.graphics.path.PathIteratorPreApi34Impl: int internalPathIteratorRawSize(long)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.compose.ui.platform.AndroidComposeView: void getUiMediaScope$annotations()
+androidx.compose.foundation.text.contextmenu.modifier.ToolbarHandlerState: androidx.compose.foundation.text.contextmenu.modifier.ToolbarHandlerState valueOf(java.lang.String)
+com.kiran.upitracker.ui.screens.activity.ActivityFilter: com.kiran.upitracker.ui.screens.activity.ActivityFilter[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: void setInsets(int,androidx.core.graphics.Insets)
+androidx.window.reflection.JFunction2: java.lang.Object apply(java.lang.Object)
+androidx.compose.ui.platform.AndroidComposeView: boolean getScrollCaptureInProgress()
+androidx.compose.foundation.text.selection.CrossStatus: androidx.compose.foundation.text.selection.CrossStatus[] values()
+androidx.compose.ui.window.PopupLayout: void setLayoutDirection(int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.input.InputModeManagerImpl getInputModeManager()
+androidx.compose.animation.core.MutatePriority: androidx.compose.animation.core.MutatePriority[] values()
+androidx.compose.ui.platform.AndroidComposeView: long getLastMatrixRecalculationAnimationTime$androidx_compose_ui_ui()
+androidx.core.graphics.drawable.IconCompatParcelizer: androidx.core.graphics.drawable.IconCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.compose.foundation.gestures.Orientation: androidx.compose.foundation.gestures.Orientation valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl20: void setTypeMaxBoundingRectsMap(android.graphics.Rect[][])
+androidx.compose.ui.window.PopupLayout: void setContent(kotlin.jvm.functions.Function2)
+kotlin.DeprecationLevel: kotlin.DeprecationLevel valueOf(java.lang.String)
+androidx.compose.ui.graphics.layer.view.ViewLayerContainer: void dispatchGetDisplayList()
+androidx.datastore.preferences.protobuf.CodedInputStream$VarintExperiment: androidx.datastore.preferences.protobuf.CodedInputStream$VarintExperiment[] values()
+androidx.compose.ui.platform.AbstractComposeView: void setTransitionGroup(boolean)
+androidx.compose.foundation.text.selection.SelectedTextType: androidx.compose.foundation.text.selection.SelectedTextType valueOf(java.lang.String)
+androidx.compose.ui.node.TraversableNode$Companion$TraverseDescendantsAction: androidx.compose.ui.node.TraversableNode$Companion$TraverseDescendantsAction[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: androidx.core.view.WindowInsetsCompat build()
+androidx.core.graphics.drawable.IconCompatParcelizer: IconCompatParcelizer()
+com.kiran.upitracker.parsing.GenericUpiParser: GenericUpiParser()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityPreCreated(android.app.Activity,android.os.Bundle)
+androidx.compose.ui.text.internal.InlineClassHelperKt: java.lang.Void throwIllegalArgumentExceptionForNullCheck(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getRootStableInsets()
+androidx.room.MultiInstanceInvalidationService: MultiInstanceInvalidationService()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.RootForTest$UncaughtExceptionHandler getUncaughtExceptionHandler$androidx_compose_ui_ui()
+androidx.work.Worker: Worker(android.content.Context,androidx.work.WorkerParameters)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.graphics.CanvasHolder getCanvasHolder()
+androidx.compose.animation.MutationPhase: androidx.compose.animation.MutationPhase valueOf(java.lang.String)
+androidx.graphics.path.PathIteratorPreApi34Impl: long createInternalPathIterator(android.graphics.Path,int,float)
+com.kiran.upitracker.app.DatabaseModule: com.kiran.upitracker.data.db.AppDatabase provideDatabase(android.content.Context)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.text.font.FontFamily$Resolver getFontFamilyResolver()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityStopped(android.app.Activity)
+androidx.compose.ui.node.LayoutNode$UsageByParent: androidx.compose.ui.node.LayoutNode$UsageByParent[] values()
+kotlin.time.DurationUnit: kotlin.time.DurationUnit[] values()
+com.kiran.upitracker.ingestion.SmsReceiver: void setIngestion(com.kiran.upitracker.ingestion.SmsIngestionService)
+androidx.compose.material3.SnackbarResult: androidx.compose.material3.SnackbarResult valueOf(java.lang.String)
+com.kiran.upitracker.domain.model.Direction: com.kiran.upitracker.domain.model.Direction valueOf(java.lang.String)
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons valueOf(java.lang.String)
+androidx.datastore.preferences.protobuf.ProtoSyntax: androidx.datastore.preferences.protobuf.ProtoSyntax valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: WindowInsetsCompat$BuilderImpl29(androidx.core.view.WindowInsetsCompat)
+androidx.compose.ui.focus.FocusStateImpl: androidx.compose.ui.focus.FocusStateImpl[] values()
+kotlinx.coroutines.flow.SharingCommand: kotlinx.coroutines.flow.SharingCommand[] values()
+androidx.core.view.WindowInsetsCompat$TypeImpl30: int toPlatformType(int)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsetsIgnoringVisibility(int)
+androidx.compose.ui.input.pointer.util.VelocityTracker1D$Strategy: androidx.compose.ui.input.pointer.util.VelocityTracker1D$Strategy[] values()
+kotlinx.coroutines.flow.SharingCommand: kotlinx.coroutines.flow.SharingCommand valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.ComposeViewContext getComposeViewContext()
+androidx.core.view.WindowInsetsCompat$BuilderImpl34: WindowInsetsCompat$BuilderImpl34(androidx.core.view.WindowInsetsCompat)
+androidx.compose.ui.layout.IntrinsicWidthHeight: androidx.compose.ui.layout.IntrinsicWidthHeight[] values()
+com.kiran.upitracker.ui.components.AmountDisplayMode: com.kiran.upitracker.ui.components.AmountDisplayMode valueOf(java.lang.String)
+androidx.compose.ui.graphics.layer.ViewLayer: androidx.compose.ui.graphics.CanvasHolder getCanvasHolder()
+androidx.compose.ui.platform.AbstractComposeView: int getAutoClearFocusBehavior-4UtRPd4()
+com.kiran.upitracker.ui.components.MainTab: com.kiran.upitracker.ui.components.MainTab valueOf(java.lang.String)
+androidx.compose.ui.input.pointer.PointerInputEventHandler: java.lang.Object invoke(androidx.compose.ui.input.pointer.PointerInputScope,kotlin.coroutines.Continuation)
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootViewData(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl: boolean isVisible(int)
+androidx.compose.ui.platform.AndroidComposeView: void setContentCaptureManager$androidx_compose_ui_ui(androidx.compose.ui.contentcapture.AndroidContentCaptureManager)
+androidx.compose.ui.input.pointer.util.VelocityTracker1D$Strategy: androidx.compose.ui.input.pointer.util.VelocityTracker1D$Strategy valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.autofill.AndroidAutofillManager getAutofillManager()
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons[] values()
+com.kiran.upitracker.data.db.AppDatabase: AppDatabase()
+androidx.core.view.ViewCompat$Api28Impl: java.lang.CharSequence getAccessibilityPaneTitle(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.WindowInsetsCompat$BuilderImpl34: WindowInsetsCompat$BuilderImpl34()
+androidx.compose.foundation.internal.InlineClassHelperKt: java.lang.Void throwIllegalArgumentExceptionForNullCheck(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.runtime.retain.RetainedValuesStore getRetainedValuesStore()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.adaptive.UiMediaScopeImpl getUiMediaScope()
+androidx.sqlite.driver.SupportSQLiteStatement$Companion$TransactionOperation: androidx.sqlite.driver.SupportSQLiteStatement$Companion$TransactionOperation[] values()
+androidx.compose.foundation.gestures.DragDetectionState$AwaitDown$AwaitTouchSlop: androidx.compose.foundation.gestures.DragDetectionState$AwaitDown$AwaitTouchSlop valueOf(java.lang.String)
+androidx.compose.foundation.text.selection.DownResolution: androidx.compose.foundation.text.selection.DownResolution[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl35: WindowInsetsCompat$BuilderImpl35(androidx.core.view.WindowInsetsCompat)
+androidx.work.ListenableWorker: androidx.work.WorkerFactory getWorkerFactory()
+androidx.core.view.ViewCompat$Api21Impl: void setOnApplyWindowInsetsListener(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+androidx.lifecycle.ReportFragment: ReportFragment()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostCreated(android.app.Activity,android.os.Bundle)
+androidx.work.NetworkType: androidx.work.NetworkType[] values()
+androidx.compose.ui.internal.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean systemBarVisibilityEquals(int,int)
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.unit.IntRect getDisplayBounds()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostResumed(android.app.Activity)
+androidx.compose.ui.state.ToggleableState: androidx.compose.ui.state.ToggleableState valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.Clipboard getClipboard()
+androidx.core.view.ViewCompat$Api28Impl: boolean isScreenReaderFocusable(android.view.View)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setTappableElementInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl20: android.graphics.Rect[] getBoundingRectsFromInsets(androidx.core.graphics.Insets)
+androidx.compose.ui.util.ListUtilsKt: java.lang.Void throwNoSuchElementException(java.lang.String)
+com.kiran.upitracker.ingestion.SmsReceiver: void onReceive(android.content.Context,android.content.Intent)
+androidx.compose.ui.platform.Api37_1Impl: int getFocusTraversalThreshold(android.view.ViewConfiguration,int,int,int)
+com.kiran.upitracker.ui.screens.activity.ActivityFilter: com.kiran.upitracker.ui.screens.activity.ActivityFilter valueOf(java.lang.String)
+com.kiran.upitracker.ingestion.IngestWorker: IngestWorker(android.content.Context,androidx.work.WorkerParameters,com.kiran.upitracker.ingestion.SmsIngestionService,com.kiran.upitracker.ingestion.PaymentTagNotifier)
+androidx.lifecycle.Lifecycle$State: androidx.lifecycle.Lifecycle$State[] values()
+androidx.compose.foundation.layout.Direction: androidx.compose.foundation.layout.Direction valueOf(java.lang.String)
+com.kiran.upitracker.ingestion.InboxBackfillWorker: java.lang.Object doWork(kotlin.coroutines.Continuation)
+androidx.datastore.preferences.protobuf.GeneratedMessageLite$MethodToInvoke: androidx.datastore.preferences.protobuf.GeneratedMessageLite$MethodToInvoke[] values()
+androidx.window.reflection.Consumer2: void accept(java.lang.Object)
+com.kiran.upitracker.ingestion.SmsReceiver: com.kiran.upitracker.ingestion.PaymentTagNotifier getPaymentTagNotifier()
+androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicMinMax: androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicMinMax valueOf(java.lang.String)
+androidx.core.view.ViewCompat$Api21Impl$1: android.view.WindowInsets onApplyWindowInsets(android.view.View,android.view.WindowInsets)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPaused(android.app.Activity)
+android.support.v4.graphics.drawable.IconCompatParcelizer: androidx.core.graphics.drawable.IconCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.compose.ui.platform.AndroidComposeView: void getLastMatrixRecalculationAnimationTime$androidx_compose_ui_ui$annotations()
+androidx.datastore.preferences.protobuf.WireFormat$FieldType: androidx.datastore.preferences.protobuf.WireFormat$FieldType valueOf(java.lang.String)
+com.kiran.upitracker.app.MainActivity: MainActivity()
+com.kiran.upitracker.ui.screens.review.ReviewQueueViewModel: ReviewQueueViewModel(com.kiran.upitracker.domain.usecase.GetReviewQueueUseCase,com.kiran.upitracker.data.repo.MetadataRepository,com.kiran.upitracker.domain.usecase.ResolveReviewItemUseCase)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.geometry.Rect getEmbeddedViewFocusRect()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: ReportFragment$LifecycleCallbacks()
+androidx.compose.ui.platform.Api24Impl: void setPointerIcon(android.view.View,androidx.compose.ui.input.pointer.PointerIcon)
+androidx.compose.foundation.MutatePriority: androidx.compose.foundation.MutatePriority valueOf(java.lang.String)
+androidx.compose.ui.util.ListUtilsKt: void throwUnsupportedOperationException(java.lang.String)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityDestroyed(android.app.Activity)
+com.kiran.upitracker.domain.usecase.GetTodaySummaryUseCase: GetTodaySummaryUseCase(com.kiran.upitracker.data.repo.TransactionRepository,com.kiran.upitracker.data.repo.RawMessageRepository)
+androidx.core.view.WindowInsetsCompat$Impl20: void setSystemUiVisibility(int)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getSystemGestureInsets()
+androidx.compose.ui.window.PopupLayout: void setParentLayoutDirection(androidx.compose.ui.unit.LayoutDirection)
+androidx.work.CoroutineWorker: kotlinx.coroutines.CoroutineDispatcher getCoroutineContext()
+com.kiran.upitracker.ingestion.Hilt_SmsReceiver: void inject(android.content.Context)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int)
+androidx.concurrent.futures.DirectExecutor: androidx.concurrent.futures.DirectExecutor valueOf(java.lang.String)
+com.kiran.upitracker.ingestion.NotificationEnricher: void onNotificationPosted(android.service.notification.StatusBarNotification)
+com.kiran.upitracker.ingestion.Hilt_NotificationEnricher: dagger.hilt.internal.GeneratedComponentManager componentManager()
+com.kiran.upitracker.domain.model.Direction: com.kiran.upitracker.domain.model.Direction[] values()
+androidx.profileinstaller.ProfileInstallReceiver: ProfileInstallReceiver()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.DisposableSaveableStateRegistry getSavedStateRegistry()
+androidx.compose.runtime.composer.linkbuffer.SlotTableKt: void throwConcurrentModificationException()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.layout.Placeable$PlacementScope getPlacementScope()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.room.ObservedTableStates$ObserveOp: androidx.room.ObservedTableStates$ObserveOp valueOf(java.lang.String)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityPaused(android.app.Activity)
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+com.kiran.upitracker.ui.screens.detail.TransactionDetailViewModel: TransactionDetailViewModel(com.kiran.upitracker.data.repo.TransactionRepository,com.kiran.upitracker.data.repo.MetadataRepository,com.kiran.upitracker.domain.Categorizer)
+androidx.compose.runtime.collection.MutableVectorKt: void throwListIndexOutOfBoundsException(int,int)
+androidx.navigation.SavedStateViewModel: SavedStateViewModel(androidx.lifecycle.SavedStateHandle)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.ViewTreeHostDefaultProvider getHostDefaultProvider()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int,boolean)
+androidx.compose.ui.platform.AndroidComposeView: boolean getDerivedIsAttached()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: WindowInsetsCompat$BuilderImpl29()
+androidx.compose.ui.focus.CustomDestinationResult: androidx.compose.ui.focus.CustomDestinationResult[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl35: WindowInsetsCompat$BuilderImpl35()
+androidx.datastore.preferences.protobuf.WireFormat$FieldType: androidx.datastore.preferences.protobuf.WireFormat$FieldType[] values()
+androidx.compose.ui.platform.Api31Impl: void clearViewTranslationCallback(android.view.View)
+com.kiran.upitracker.domain.usecase.GetTopPayeesUseCase: GetTopPayeesUseCase(com.kiran.upitracker.data.repo.TransactionRepository)
+androidx.work.BackoffPolicy: androidx.work.BackoffPolicy valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: int hashCode()
+com.kiran.upitracker.ingestion.BackfillProcessor: BackfillProcessor(com.kiran.upitracker.ingestion.SmsInboxReader,com.kiran.upitracker.parsing.BankSenderFilter,com.kiran.upitracker.ingestion.SmsIngestionService,com.kiran.upitracker.data.settings.SettingsStore)
+androidx.work.ExistingWorkPolicy: androidx.work.ExistingWorkPolicy[] values()
+androidx.activity.EdgeToEdgeApi26: void setUp(androidx.activity.SystemBarStyle,androidx.activity.SystemBarStyle,android.view.Window,android.view.View,boolean,boolean)
+androidx.compose.ui.unit.ConstraintsKt: void throwInvalidConstraintException(int,int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.LayoutNode getRoot()
+androidx.compose.runtime.composer.gapbuffer.SlotTableKt: void throwConcurrentModificationException()
+androidx.compose.ui.platform.AndroidComposeView: void setAttached(boolean)
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: WindowInsetsCompat$BuilderImpl30()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+androidx.compose.ui.platform.AbstractComposeView: void setViewCompositionStrategy(androidx.compose.ui.platform.ViewCompositionStrategy)
+androidx.core.view.WindowInsetsCompat$Impl: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+androidx.compose.ui.window.PopupLayout: void setPositionProvider(androidx.compose.ui.window.PopupPositionProvider)
+androidx.core.view.WindowInsetsCompat$Impl34: void initDisplayShape(android.view.View)
+com.kiran.upitracker.ingestion.SmsReceiver: java.lang.CharSequence processIntent$lambda$1(android.telephony.SmsMessage)
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+com.kiran.upitracker.ingestion.NotificationEnricher: NotificationEnricher()
+androidx.core.view.WindowInsetsCompat$Impl: void setTypeMaxBoundingRectsMap(android.graphics.Rect[][])
+androidx.work.CoroutineWorker: com.google.common.util.concurrent.ListenableFuture getForegroundInfoAsync()
+androidx.compose.ui.platform.AndroidComposeView: androidx.collection.IntObjectMap getLayoutNodes()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.contentcapture.AndroidContentCaptureManager getContentCaptureManager$androidx_compose_ui_ui()
+androidx.compose.ui.platform.AndroidComposeView: void set_uiMediaScope$androidx_compose_ui_ui(androidx.compose.ui.adaptive.UiMediaScopeImpl)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.layout.WindowInsetsWatcher getInsetsWatcher()
+androidx.window.area.reflectionguard.ExtensionWindowAreaStatusRequirements: android.util.DisplayMetrics getWindowAreaDisplayMetrics()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.spatial.RectManager getRectManager()
+androidx.work.CoroutineWorker: java.lang.Object setForeground(androidx.work.ForegroundInfo,kotlin.coroutines.Continuation)
+androidx.compose.ui.platform.Api24Impl: boolean startDragAndDrop(android.view.View,androidx.compose.ui.draganddrop.DragAndDropTransferData,androidx.compose.ui.draganddrop.ComposeDragShadowBuilder)
+androidx.datastore.preferences.protobuf.FieldType$Collection: androidx.datastore.preferences.protobuf.FieldType$Collection valueOf(java.lang.String)
+androidx.compose.ui.window.PopupLayout: void setParentLayoutCoordinates(androidx.compose.ui.layout.LayoutCoordinates)
+androidx.core.view.WindowInsetsCompat$BuilderImpl35: void initTypeBoundingRects(androidx.core.view.WindowInsetsCompat)
+com.kiran.upitracker.ingestion.SmsReceiver: void processIntent$app$default(com.kiran.upitracker.ingestion.SmsReceiver,android.content.Intent,android.content.BroadcastReceiver$PendingResult,kotlinx.coroutines.CoroutineScope,int,java.lang.Object)
+androidx.compose.foundation.text.KeyCommand: androidx.compose.foundation.text.KeyCommand[] values()
+androidx.compose.foundation.text.TextContextMenuItems: androidx.compose.foundation.text.TextContextMenuItems valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl34: boolean isVisible(int)
+androidx.compose.ui.window.PopupLayout: java.lang.String getTestTag()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.autofill.AutofillTree getAutofillTree()
+androidx.core.view.WindowInsetsCompat$Impl20: java.util.List getBoundingRectsIgnoringVisibility(int)
+com.kiran.upitracker.domain.usecase.ResolveReviewItemUseCase: ResolveReviewItemUseCase(com.kiran.upitracker.data.repo.RawMessageRepository)
+androidx.work.impl.diagnostics.DiagnosticsReceiver: DiagnosticsReceiver()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivitySaveInstanceState(android.app.Activity,android.os.Bundle)
+androidx.compose.ui.layout.IntrinsicMinMax: androidx.compose.ui.layout.IntrinsicMinMax[] values()
+androidx.compose.ui.window.PopupLayout: android.view.View getViewRoot()
+androidx.compose.ui.window.PopupLayout: androidx.navigationevent.NavigationEventDispatcher getNavigationEventDispatcher()
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.graphics.Insets getStableInsets()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.autofill.AutofillManager getAutofillManager()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.OwnerSnapshotObserver getSnapshotObserver()
+com.kiran.upitracker.ingestion.NotificationEnricher: void setProcessor(com.kiran.upitracker.ingestion.NotificationEnrichmentProcessor)
+com.kiran.upitracker.domain.model.ThemeMode: com.kiran.upitracker.domain.model.ThemeMode[] values()
+androidx.compose.foundation.text.contextmenu.modifier.ToolbarHandlerState: androidx.compose.foundation.text.contextmenu.modifier.ToolbarHandlerState[] values()
+androidx.window.area.reflectionguard.ExtensionWindowAreaPresentationRequirements: void setPresentationView(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getInsetsIgnoringVisibility(int)
+androidx.work.CoroutineWorker: java.lang.Object getForegroundInfo(kotlin.coroutines.Continuation)
+androidx.compose.foundation.text.TextContextMenuItems: androidx.compose.foundation.text.TextContextMenuItems[] values()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityStarted(android.app.Activity)
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl21)
+androidx.navigation.serialization.RouteBuilder$ParamType: androidx.navigation.serialization.RouteBuilder$ParamType valueOf(java.lang.String)
+androidx.compose.foundation.layout.FlowLayoutOverflow$OverflowType: androidx.compose.foundation.layout.FlowLayoutOverflow$OverflowType valueOf(java.lang.String)
+kotlinx.coroutines.CoroutineStart: kotlinx.coroutines.CoroutineStart[] values()
+androidx.core.view.WindowInsetsCompat$Impl35: java.util.List getBoundingRectsIgnoringVisibility(int)
+com.kiran.upitracker.ui.screens.onboarding.OnboardingStep: com.kiran.upitracker.ui.screens.onboarding.OnboardingStep valueOf(java.lang.String)
+androidx.compose.ui.platform.AbstractComposeView: void setParentCompositionContext(androidx.compose.runtime.CompositionContext)
+kotlinx.coroutines.android.AndroidDispatcherFactory: AndroidDispatcherFactory()
+androidx.compose.ui.platform.actionmodecallback.MenuItemOption: androidx.compose.ui.platform.actionmodecallback.MenuItemOption[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: void initDisplayShape(android.view.View)
+androidx.compose.material3.internal.InputPhase: androidx.compose.material3.internal.InputPhase[] values()
+androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackName: androidx.sqlite.db.framework.FrameworkSQLiteOpenHelper$OpenHelper$CallbackName[] values()
+androidx.compose.foundation.MutatePriority: androidx.compose.foundation.MutatePriority[] values()
+androidx.compose.ui.platform.AndroidComposeView: void setCoroutineContext(kotlin.coroutines.CoroutineContext)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.adaptive.UiMediaScopeImpl get_uiMediaScope$androidx_compose_ui_ui()
+androidx.core.view.WindowInsetsCompat$BuilderImpl31: WindowInsetsCompat$BuilderImpl31(androidx.core.view.WindowInsetsCompat)
+android.support.v4.app.RemoteActionCompatParcelizer: RemoteActionCompatParcelizer()
+androidx.compose.ui.node.LayoutNode$LayoutState: androidx.compose.ui.node.LayoutNode$LayoutState valueOf(java.lang.String)
+androidx.compose.material3.ripple.RippleHostView: void setRippleState(boolean)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.input.pointer.PointerIconService getPointerIconService()
+com.kiran.upitracker.ingestion.Hilt_NotificationEnricher: void onCreate()
+androidx.compose.ui.platform.AndroidComposeView: void setLastMatrixRecalculationAnimationTime$androidx_compose_ui_ui(long)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: androidx.core.view.WindowInsetsCompat build()
+androidx.core.view.WindowInsetsCompat$Impl: void setStableInsets(androidx.core.graphics.Insets)
+androidx.core.view.ViewCompat$Api23Impl: androidx.core.view.WindowInsetsCompat getRootWindowInsets(android.view.View)
+androidx.compose.ui.node.Invalidation: androidx.compose.ui.node.Invalidation valueOf(java.lang.String)
+androidx.compose.ui.platform.CrossWindowBlur$Api31Impl: boolean isCrossWindowBlurEnabled(android.content.Context)
+androidx.graphics.path.PathIteratorPreApi34Impl: int internalPathIteratorNext(long,float[],int)
+kotlinx.coroutines.CoroutineStart: kotlinx.coroutines.CoroutineStart valueOf(java.lang.String)
+androidx.compose.ui.platform.ComposeView: java.lang.CharSequence getAccessibilityClassName()
+com.kiran.upitracker.domain.usecase.GetReviewQueueUseCase: GetReviewQueueUseCase(com.kiran.upitracker.data.repo.RawMessageRepository)
+androidx.work.ListenableWorker: com.google.common.util.concurrent.ListenableFuture setProgressAsync(androidx.work.Data)
+com.kiran.upitracker.ui.screens.onboarding.OnboardingStep: com.kiran.upitracker.ui.screens.onboarding.OnboardingStep[] values()
+androidx.compose.animation.EnterExitState: androidx.compose.animation.EnterExitState valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: WindowInsetsCompat$BuilderImpl30(androidx.core.view.WindowInsetsCompat)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: void onActivityPostResumed(android.app.Activity)
+androidx.core.view.WindowInsetsCompat$Impl30: void copyRootViewBounds(android.view.View)
+androidx.work.ListenableWorker: java.util.List getTriggeredContentAuthorities()
+androidx.compose.foundation.text.HandleState: androidx.compose.foundation.text.HandleState[] values()
+androidx.window.reflection.Predicate2: boolean test(java.lang.Object)
+androidx.compose.ui.platform.AndroidComposeView: void setUncaughtExceptionHandler(androidx.compose.ui.node.RootForTest$UncaughtExceptionHandler)
+androidx.compose.foundation.text.selection.CrossStatus: androidx.compose.foundation.text.selection.CrossStatus valueOf(java.lang.String)
+androidx.compose.runtime.ComposerKt: java.lang.Void composeRuntimeError(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.autofill.Autofill getAutofill()
+androidx.work.CoroutineWorker: java.lang.Object setProgress(androidx.work.Data,kotlin.coroutines.Continuation)
+com.kiran.upitracker.ui.screens.insights.InsightsViewModel: InsightsViewModel(com.kiran.upitracker.data.repo.TransactionRepository,com.kiran.upitracker.domain.usecase.GetDailySeriesUseCase,com.kiran.upitracker.domain.usecase.GetCategoryBreakdownUseCase,com.kiran.upitracker.domain.usecase.GetTopPayeesUseCase)
+com.kiran.upitracker.ingestion.Hilt_NotificationEnricher: void inject()
+androidx.compose.ui.internal.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+androidx.work.ListenableWorker: java.util.List getTriggeredContentUris()
+androidx.compose.ui.platform.Api29Impl: boolean isValidMotionEvent(android.view.MotionEvent,int)
+androidx.compose.ui.platform.AndroidComposeView: boolean getHasPendingMeasureOrLayout()
+androidx.compose.ui.window.PopupLayout: void setPopupContentSize-fhxjrPA(androidx.compose.ui.unit.IntSize)
+com.kiran.upitracker.ingestion.NotificationEnricher: com.kiran.upitracker.ingestion.NotificationEnrichmentProcessor getProcessor()
+dagger.hilt.android.internal.lifecycle.DefaultViewModelFactories$InternalFactoryFactory: DefaultViewModelFactories$InternalFactoryFactory(java.util.Map,dagger.hilt.android.internal.builders.ViewModelComponentBuilder)
+androidx.concurrent.futures.DirectExecutor: androidx.concurrent.futures.DirectExecutor[] values()
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AndroidViewsHandler getAndroidViewsHandler$androidx_compose_ui_ui()
+com.kiran.upitracker.ingestion.BackfillScheduler: BackfillScheduler(android.content.Context)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.node.RootForTest getRootForTest()
+com.kiran.upitracker.ui.screens.onboarding.OnboardingViewModel: OnboardingViewModel(com.kiran.upitracker.data.repo.MetadataRepository,com.kiran.upitracker.data.settings.SettingsStore,com.kiran.upitracker.ingestion.BackfillScheduler)
+androidx.compose.ui.focus.FocusStateImpl: androidx.compose.ui.focus.FocusStateImpl valueOf(java.lang.String)
+androidx.compose.ui.node.LayoutNode$LayoutState: androidx.compose.ui.node.LayoutNode$LayoutState[] values()
+com.kiran.upitracker.app.UpiTrackerApp: UpiTrackerApp()
+androidx.compose.ui.unit.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+androidx.compose.ui.text.internal.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+androidx.compose.ui.text.input.TextInputServiceAndroid$TextInputCommand: androidx.compose.ui.text.input.TextInputServiceAndroid$TextInputCommand[] values()
+androidx.datastore.preferences.protobuf.ExtensionRegistryLite$LazyExtensionMode: androidx.datastore.preferences.protobuf.ExtensionRegistryLite$LazyExtensionMode[] values()
+androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicMinMax: androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicMinMax valueOf(java.lang.String)
+androidx.compose.animation.MutationPhase: androidx.compose.animation.MutationPhase[] values()
+androidx.compose.foundation.gestures.IndirectPointerInputDragCycleDetector$DragDetectionState$AwaitDown$AwaitTouchSlop: androidx.compose.foundation.gestures.IndirectPointerInputDragCycleDetector$DragDetectionState$AwaitDown$AwaitTouchSlop[] values()
+androidx.compose.runtime.PreconditionsKt: void throwIllegalArgumentException(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemWindowInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemWindowInsets(androidx.core.graphics.Insets)
+androidx.datastore.preferences.PreferencesProto$Value$ValueCase: androidx.datastore.preferences.PreferencesProto$Value$ValueCase valueOf(java.lang.String)
+androidx.work.impl.WorkDatabase_Impl: WorkDatabase_Impl()
+androidx.work.ListenableWorker: void stop(int)
+androidx.core.view.WindowInsetsCompat$Impl20: void initTypeBoundingRectsMaps()
+androidx.core.view.WindowInsetsCompat$Impl34: androidx.core.graphics.Insets getInsets(int)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: android.util.DisplayMetrics getRearDisplayMetrics()
+androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicWidthHeight: androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicWidthHeight[] values()
+androidx.startup.InitializationProvider: InitializationProvider()
+androidx.compose.ui.platform.AndroidComposeView: int getImportantForAutofill()
+androidx.window.core.VerificationMode: androidx.window.core.VerificationMode[] values()
+androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicMinMax: androidx.compose.ui.layout.MeasuringIntrinsics$IntrinsicMinMax[] values()
+androidx.compose.ui.internal.InlineClassHelperKt: void throwIndexOutOfBoundsException(java.lang.String)
+androidx.compose.ui.platform.Api31Impl: int getConstantForFocusDirection(int,boolean)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostStarted(android.app.Activity)
+kotlinx.coroutines.selects.TrySelectDetailedResult: kotlinx.coroutines.selects.TrySelectDetailedResult[] values()
+com.kiran.upitracker.domain.model.ThemeMode: com.kiran.upitracker.domain.model.ThemeMode valueOf(java.lang.String)
+androidx.compose.ui.node.LayoutNode$UsageByParent: androidx.compose.ui.node.LayoutNode$UsageByParent valueOf(java.lang.String)
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.layout.LayoutCoordinates getParentLayoutCoordinates()
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+androidx.core.view.WindowInsetsCompat$Impl: void initTypeBoundingRectsMaps()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.ClipboardManager getClipboardManager()
+androidx.lifecycle.SavedStateHandlesVM: SavedStateHandlesVM()
+androidx.compose.ui.platform.AndroidComposeView: void setComposeViewContext(androidx.compose.ui.platform.ComposeViewContext)
+androidx.core.view.WindowInsetsCompat$Impl: void setSystemUiVisibility(int)
+androidx.compose.ui.platform.AndroidComposeView: void getTextInputService$annotations()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.TextToolbar getTextToolbar()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void endRearDisplayPresentationSession()
+android.support.v4.app.RemoteActionCompatParcelizer: androidx.core.app.RemoteActionCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver: ForceStopRunnable$BroadcastReceiver()
+androidx.compose.ui.platform.AndroidComposeView: void setConfiguration(android.content.res.Configuration)
+androidx.compose.runtime.InvalidationResult: androidx.compose.runtime.InvalidationResult[] values()
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType[] values()
+androidx.compose.ui.input.pointer.PointerEventPass: androidx.compose.ui.input.pointer.PointerEventPass[] values()
+androidx.compose.ui.platform.AbstractComposeView: boolean getHasComposition()
+androidx.compose.ui.platform.AndroidComposeView: long getMeasureIteration()
+androidx.compose.ui.node.LookaheadPassDelegate$PlacedState: androidx.compose.ui.node.LookaheadPassDelegate$PlacedState valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.view.DisplayShapeCompat createDisplayShape(android.view.View)
+com.kiran.upitracker.domain.model.RawStatus: com.kiran.upitracker.domain.model.RawStatus[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: void loadReflectionField()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPreStopped(android.app.Activity)
+androidx.compose.ui.platform.ComposeView: void getShouldCreateCompositionOnAttachedToWindow$annotations()
+androidx.compose.foundation.layout.Direction: androidx.compose.foundation.layout.Direction[] values()
+androidx.compose.ui.input.pointer.PointerEventPass: androidx.compose.ui.input.pointer.PointerEventPass valueOf(java.lang.String)
+androidx.work.ListenableWorker: int getRunAttemptCount()
+androidx.compose.ui.platform.CrossWindowBlur$Api31Impl: androidx.compose.ui.platform.CrossWindowBlur$Api31Impl$Registration registerListener(android.content.Context,kotlin.jvm.functions.Function1)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl(androidx.core.view.WindowInsetsCompat)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPrePaused(android.app.Activity)
+androidx.compose.ui.platform.Api34Impl: android.view.MotionEvent obtainMotionEventWithClassification(long,long,int,int,android.view.MotionEvent$PointerProperties[],android.view.MotionEvent$PointerCoords[],int,int,float,float,int,int,int,int,int)
+androidx.compose.foundation.text.selection.DownResolution: androidx.compose.foundation.text.selection.DownResolution valueOf(java.lang.String)
+kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState: kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState valueOf(java.lang.String)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityDestroyed(android.app.Activity)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void startRearDisplaySession(android.app.Activity,androidx.window.extensions.core.util.function.Consumer)
+androidx.core.view.ViewCompat$Api28Impl: boolean isAccessibilityHeading(android.view.View)
+com.kiran.upitracker.ingestion.Hilt_NotificationEnricher: dagger.hilt.android.internal.managers.ServiceComponentManager createComponentManager()
+androidx.work.ListenableWorker: java.util.UUID getId()
+androidx.room.RoomDatabase$JournalMode: androidx.room.RoomDatabase$JournalMode valueOf(java.lang.String)
+androidx.compose.foundation.gestures.Orientation: androidx.compose.foundation.gestures.Orientation[] values()
+androidx.compose.ui.layout.IntrinsicMinMax: androidx.compose.ui.layout.IntrinsicMinMax valueOf(java.lang.String)
+androidx.compose.ui.graphics.WrapperVerificationHelperMethods: void setColor-4WTKRHQ(android.graphics.Paint,long)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setStableInsets(androidx.core.graphics.Insets)
+androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicWidthHeight: androidx.compose.ui.node.NodeMeasuringIntrinsics$IntrinsicWidthHeight valueOf(java.lang.String)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.semantics.SemanticsOwner getSemanticsOwner()
+androidx.room.ObservedTableStates$ObserveOp: androidx.room.ObservedTableStates$ObserveOp[] values()
+com.kiran.upitracker.domain.usecase.InsightRange: com.kiran.upitracker.domain.usecase.InsightRange[] values()
+androidx.compose.material3.SnackbarDuration: androidx.compose.material3.SnackbarDuration[] values()
+androidx.compose.ui.platform.AndroidComposeView: void setPrimaryDirectionalMotionAxisOverride-r2epLt8$androidx_compose_ui_ui(androidx.compose.ui.input.indirect.IndirectPointerEventPrimaryDirectionalMotionAxis)
+com.kiran.upitracker.ui.components.AmountDisplayMode: com.kiran.upitracker.ui.components.AmountDisplayMode[] values()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.LifecycleRetainedValuesStoreOwner$FrameEndScheduler getFrameEndScheduler$androidx_compose_ui_ui()
+androidx.activity.EdgeToEdgeApi30: void adjustLayoutInDisplayCutoutMode(android.view.Window)
+androidx.work.CoroutineWorker: void onStopped()
+androidx.compose.ui.platform.Api29Impl: void calculateMatrixToWindow-V2T6pWw(android.view.View,float[],android.graphics.Matrix,int[])
+androidx.compose.runtime.retain.impl.PreconditionsKt: void throwIllegalStateException(java.lang.String)
+androidx.sqlite.driver.SupportSQLiteStatement$Companion$TransactionOperation: androidx.sqlite.driver.SupportSQLiteStatement$Companion$TransactionOperation valueOf(java.lang.String)
+androidx.work.WorkInfo$State: androidx.work.WorkInfo$State valueOf(java.lang.String)
+kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState: kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState[] values()
+androidx.work.impl.workers.DiagnosticsWorker: DiagnosticsWorker(android.content.Context,androidx.work.WorkerParameters)
+androidx.compose.ui.platform.AndroidComposeView: kotlin.coroutines.CoroutineContext getCoroutineContext()
+androidx.compose.ui.platform.LifecycleRetainedValuesStoreOwner: LifecycleRetainedValuesStoreOwner()
+androidx.compose.ui.autofill.AutofillType: androidx.compose.ui.autofill.AutofillType valueOf(java.lang.String)
+androidx.compose.ui.contentcapture.ContentCaptureEventType: androidx.compose.ui.contentcapture.ContentCaptureEventType valueOf(java.lang.String)
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback: LifecycleDispatcher$DispatcherActivityCallback()
+androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback: void onDeviceStateChanged(androidx.window.sidecar.SidecarDeviceState)
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+com.kiran.upitracker.ingestion.IngestWorker: java.lang.Object doWork(kotlin.coroutines.Continuation)
+androidx.datastore.preferences.protobuf.JavaType: androidx.datastore.preferences.protobuf.JavaType valueOf(java.lang.String)
+androidx.compose.ui.layout.IntrinsicWidthHeight: androidx.compose.ui.layout.IntrinsicWidthHeight valueOf(java.lang.String)
+androidx.work.CoroutineWorker: CoroutineWorker(android.content.Context,androidx.work.WorkerParameters)
+com.kiran.upitracker.data.repo.MonthlyPlanRepository: MonthlyPlanRepository(com.kiran.upitracker.data.db.AppDatabase,com.kiran.upitracker.data.db.dao.MonthlyPlanDao)
+androidx.compose.ui.platform.AndroidComposeView: void get_uiMediaScope$androidx_compose_ui_ui$annotations()
+androidx.compose.ui.graphics.layer.ViewLayer: void setCanUseCompositingLayer$androidx_compose_ui_ui_graphics(boolean)
+androidx.compose.foundation.gestures.DragDetectionState$AwaitDown$AwaitTouchSlop: androidx.compose.foundation.gestures.DragDetectionState$AwaitDown$AwaitTouchSlop[] values()
+androidx.compose.ui.window.PopupLayout: androidx.compose.ui.platform.AbstractComposeView getSubCompositionView()
+androidx.work.OutOfQuotaPolicy: androidx.work.OutOfQuotaPolicy[] values()
+androidx.core.app.NotificationCompat$BubbleMetadata$Api29Impl: android.app.Notification$BubbleMetadata toPlatform(androidx.core.app.NotificationCompat$BubbleMetadata)
+androidx.compose.material3.SheetValue: androidx.compose.material3.SheetValue valueOf(java.lang.String)
+androidx.graphics.path.PathIteratorPreApi34Impl: boolean internalPathIteratorHasNext(long)
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+androidx.compose.ui.platform.Api23Impl: void setClassName(android.view.ViewStructure,android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl20)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.AndroidComposeView getOutOfFrameExecutor()
+androidx.compose.ui.platform.Api26Impl: void focusable(android.view.View,int,boolean)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: androidx.core.view.WindowInsetsCompat build()
+androidx.compose.ui.window.Api30Impl: int getMaxDialogHeightExcludingSystemBarInsets(android.view.Window)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setInsets(int,androidx.core.graphics.Insets)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityResumed(android.app.Activity)
+androidx.core.view.WindowInsetsCompat$Impl30: boolean isVisible(int)
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl30)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.platform.GraphicsResourceCache getGraphicsResourceCache()
+androidx.work.CoroutineWorker: java.lang.Object getForegroundInfo$suspendImpl(androidx.work.CoroutineWorker,kotlin.coroutines.Continuation)
+androidx.compose.ui.platform.Api31Impl: void setViewTranslationCallback(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl20: java.util.List getBoundingRects(int)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat inset(int,int,int,int)
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.layout.InsetsListener getInsetsListener()
+androidx.graphics.path.ConicConverter: int internalConicToQuadratics(float[],int,float[],float,float)
+androidx.compose.ui.graphics.Path$Direction: androidx.compose.ui.graphics.Path$Direction valueOf(java.lang.String)
+androidx.activity.EdgeToEdgeApi29: void setUp(androidx.activity.SystemBarStyle,androidx.activity.SystemBarStyle,android.view.Window,android.view.View,boolean,boolean)
+com.kiran.upitracker.parsing.DefaultMessageClassifier: DefaultMessageClassifier()
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void startRearDisplayPresentationSession(android.app.Activity,androidx.window.extensions.core.util.function.Consumer)
+com.kiran.upitracker.domain.DefaultCategorizer: DefaultCategorizer(com.kiran.upitracker.data.db.dao.MerchantRuleDao)
+androidx.compose.ui.platform.AndroidViewsHandler: java.util.HashMap getHolderToLayoutNode()
+androidx.navigation.serialization.RouteBuilder$ParamType: androidx.navigation.serialization.RouteBuilder$ParamType[] values()
+androidx.core.view.WindowInsetsCompat$Impl20: boolean isVisible(int)
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event[] values()
+androidx.profileinstaller.ProfileInstallerInitializer: ProfileInstallerInitializer()
+androidx.compose.ui.platform.AndroidAccessibilityManager$Api29Impl: int getRecommendedTimeoutMillis(android.view.accessibility.AccessibilityManager,int,int)
+com.kiran.upitracker.parsing.AllowlistBankSenderFilter: AllowlistBankSenderFilter(com.kiran.upitracker.data.db.dao.BankSenderDao)
+com.kiran.upitracker.ingestion.WorkManagerIngestScheduler: WorkManagerIngestScheduler(android.content.Context)
+com.kiran.upitracker.ingestion.ContentResolverSmsInboxReader: ContentResolverSmsInboxReader(android.content.Context)
+androidx.compose.foundation.layout.internal.InlineClassHelperKt: void throwIllegalArgumentException(java.lang.String)
+com.kiran.upitracker.domain.model.Source: com.kiran.upitracker.domain.model.Source valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl36: WindowInsetsCompat$BuilderImpl36()
+androidx.work.ListenableWorker: android.content.Context getApplicationContext()
+androidx.core.view.WindowInsetsCompat$Impl31: WindowInsetsCompat$Impl31(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.compose.ui.platform.AndroidComposeView: android.view.Window getWindow$androidx_compose_ui_ui()
+androidx.core.view.ViewCompat$Api30Impl: java.lang.CharSequence getStateDescription(android.view.View)
+androidx.compose.material3.SheetValue: androidx.compose.material3.SheetValue[] values()
+androidx.compose.ui.platform.AndroidComposeView: androidx.compose.ui.focus.FocusOwner getFocusOwner()
+com.kiran.upitracker.parsing.banks.IciciBankParser: IciciBankParser()
+androidx.compose.ui.platform.AbstractComposeView: void setParentContext(androidx.compose.runtime.CompositionContext)
+androidx.compose.foundation.internal.InlineClassHelperKt: void throwIllegalStateException(java.lang.String)
+androidx.window.core.VerificationMode: androidx.window.core.VerificationMode valueOf(java.lang.String)
+androidx.datastore.preferences.protobuf.GeneratedMessageLite$MethodToInvoke: androidx.datastore.preferences.protobuf.GeneratedMessageLite$MethodToInvoke valueOf(java.lang.String)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.compose.ui.platform.AndroidComposeView: void setUncaughtExceptionHandler$androidx_compose_ui_ui(androidx.compose.ui.node.RootForTest$UncaughtExceptionHandler)
+androidx.core.view.WindowInsetsCompat$Impl: void setDisplayShape(androidx.core.view.DisplayShapeCompat)
+kotlin.text.RegexOption: kotlin.text.RegexOption[] values()
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.compose.foundation.internal.InlineClassHelperKt: java.lang.Void throwIllegalStateExceptionForNullCheck(java.lang.String)
+androidx.work.WorkManagerInitializer: WorkManagerInitializer()
+androidx.core.view.WindowInsetsCompat$Impl21: boolean isConsumed()
+com.kiran.upitracker.ingestion.SmsReceiver: void setPaymentTagNotifier(com.kiran.upitracker.ingestion.PaymentTagNotifier)
+androidx.datastore.preferences.protobuf.JavaType: androidx.datastore.preferences.protobuf.JavaType[] values()
+com.kiran.upitracker.ingestion.SmsReceiver: void processIntent$app(android.content.Intent,android.content.BroadcastReceiver$PendingResult,kotlinx.coroutines.CoroutineScope)
+androidx.compose.ui.platform.AbstractComposeView: void setShowLayoutBounds(boolean)
+com.kiran.upitracker.domain.usecase.GetDailySeriesUseCase: GetDailySeriesUseCase(com.kiran.upitracker.data.repo.TransactionRepository)
+androidx.core.view.WindowInsetsCompat$BuilderImpl34: void setInsets(int,androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl21: void setStableInsets(androidx.core.graphics.Insets)
+androidx.datastore.preferences.PreferencesProto$Value$ValueCase: androidx.datastore.preferences.PreferencesProto$Value$ValueCase[] values()
+androidx.work.DirectExecutor: androidx.work.DirectExecutor[] values()

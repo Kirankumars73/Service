@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kiran.upitracker.domain.DuplicateResolverAndCategorizerTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-06T10:23:33.313Z" hostname="Prime" time="0.14">
+  <properties/>
+  <testcase name="duplicateResolver_detectsUpiRefAndDedupeKeyAndHandlesConcurrency" classname="com.kiran.upitracker.domain.DuplicateResolverAndCategorizerTest" time="0.086"/>
+  <testcase name="categorizer_respectsPriorityAndLearnsUserRules" classname="com.kiran.upitracker.domain.DuplicateResolverAndCategorizerTest" time="0.05"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.5.3" type="partial_results">
+    <map id="NotificationPermission">
+        <entry
+            name="source"
+            boolean="true"/>
+    </map>
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/kiran/upitracker/ui/screens/settings/SettingsScreen.kt"
+                            line="91"
+                            column="35"
+                            startOffset="3779"
+                            endLine="91"
+                            endColumn="89"
+                            endOffset="3833"/>
+                    </map>
+                    <map id="android.settings.APPLICATION_DETAILS_SETTINGS (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/kiran/upitracker/app/MainActivity.kt"
+                            line="211"
+                            column="46"
+                            startOffset="8831"
+                            endLine="211"
+                            endColumn="98"
+                            endOffset="8883"/>
+                        <location id="1"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/kiran/upitracker/ui/screens/onboarding/OnboardingScreen.kt"
+                            line="107"
+                            column="26"
+                            startOffset="4546"
+                            endLine="107"
+                            endColumn="78"
+                            endOffset="4598"/>
+                        <location id="2"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/kiran/upitracker/ui/screens/settings/SettingsScreen.kt"
+                            line="530"
+                            column="42"
+                            startOffset="22777"
+                            endLine="530"
+                            endColumn="94"
+                            endOffset="22829"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.kiran.upitracker.app.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="color[launcher_bg(U)],drawable[ic_launcher_foreground(U)],font[inter_light(U),inter_medium(U),inter_regular(U),inter_semibold(U)],mipmap[ic_launcher(U)],string[app_name(U),notif_listener_label(U),today_empty(U),activity_empty(U),sms_permission_rationale(U),sms_permission_denied(U),review_item_missing_amount(U),delete_all_prompt(U),delete_all_action(U),import_progress(U),onboarding_title(U),onboarding_privacy(U)],style[Theme_UpiTracker(U)],xml[data_extraction_rules(U),backup_rules(U)];6^0^1;;;"/>
+    </map>
+
+</incidents>

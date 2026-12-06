@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kiran.upitracker.domain.usecase.UseCasesAndViewModelsTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-06T10:23:33.467Z" hostname="Prime" time="0.221">
+  <properties/>
+  <testcase name="activityViewModel_deleteAndUndoRestoresSameTransaction" classname="com.kiran.upitracker.domain.usecase.UseCasesAndViewModelsTest" time="0.084"/>
+  <testcase name="getDailySeriesAndInsightsViewModel_zeroFillsAndMatchesDbSums" classname="com.kiran.upitracker.domain.usecase.UseCasesAndViewModelsTest" time="0.053"/>
+  <testcase name="resolveReviewItem_createsTransactionAndClearsQueue" classname="com.kiran.upitracker.domain.usecase.UseCasesAndViewModelsTest" time="0.036"/>
+  <testcase name="getTodaySummary_updatesLiveAndAppliesLessThan30DayAverageRule" classname="com.kiran.upitracker.domain.usecase.UseCasesAndViewModelsTest" time="0.043"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

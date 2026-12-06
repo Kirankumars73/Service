@@ -1,0 +1,23 @@
+com.kiran.upitracker
+color launcher_bg
+drawable ic_launcher_foreground
+font inter_light
+font inter_medium
+font inter_regular
+font inter_semibold
+mipmap ic_launcher
+string activity_empty
+string app_name
+string delete_all_action
+string delete_all_prompt
+string import_progress
+string notif_listener_label
+string onboarding_privacy
+string onboarding_title
+string review_item_missing_amount
+string sms_permission_denied
+string sms_permission_rationale
+string today_empty
+style Theme_UpiTracker
+xml backup_rules
+xml data_extraction_rules

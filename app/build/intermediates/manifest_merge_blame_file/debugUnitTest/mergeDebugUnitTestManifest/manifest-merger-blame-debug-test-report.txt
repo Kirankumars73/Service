@@ -1,0 +1,370 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.kiran.upitracker.debug" >
+4
+5    <uses-sdk
+5-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:6:5-8:41
+6        android:minSdkVersion="26"
+6-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:7:9-35
+7        android:targetSdkVersion="37" />
+7-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:8:9-38
+8
+9    <!-- Strictly offline: NEVER declare INTERNET permission. -->
+10    <uses-feature
+10-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:11:5-13:36
+11        android:name="android.hardware.telephony"
+11-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:12:9-50
+12        android:required="false" />
+12-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:13:9-33
+13
+14    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+14-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:15:5-70
+14-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:15:22-67
+15    <uses-permission android:name="android.permission.READ_SMS" />
+15-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:16:5-67
+15-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:16:22-64
+16    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+16-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:17:5-77
+16-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:17:22-74
+17    <uses-permission android:name="android.permission.WAKE_LOCK" />
+17-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:23:5-68
+17-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:23:22-65
+18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+18-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:24:5-79
+18-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:24:22-76
+19    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+19-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:25:5-81
+19-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:25:22-78
+20    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+20-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:26:5-77
+20-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:26:22-74
+21    <uses-permission android:name="android.permission.REORDER_TASKS" />
+21-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:24:5-72
+21-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:24:22-69
+22
+23    <permission
+23-->[androidx.core:core:1.19.1] /home/kiran/.gradle/caches/9.9.3/transforms/ac9d958818b1ecb13ab45a3411b44a03/transformed/core-1.19.1/AndroidManifest.xml:22:5-24:47
+24        android:name="com.kiran.upitracker.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+24-->[androidx.core:core:1.19.1] /home/kiran/.gradle/caches/9.9.3/transforms/ac9d958818b1ecb13ab45a3411b44a03/transformed/core-1.19.1/AndroidManifest.xml:23:9-81
+25        android:protectionLevel="signature" />
+25-->[androidx.core:core:1.19.1] /home/kiran/.gradle/caches/9.9.3/transforms/ac9d958818b1ecb13ab45a3411b44a03/transformed/core-1.19.1/AndroidManifest.xml:24:9-44
+26
+27    <uses-permission android:name="com.kiran.upitracker.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+27-->[androidx.core:core:1.19.1] /home/kiran/.gradle/caches/9.9.3/transforms/ac9d958818b1ecb13ab45a3411b44a03/transformed/core-1.19.1/AndroidManifest.xml:26:5-97
+27-->[androidx.core:core:1.19.1] /home/kiran/.gradle/caches/9.9.3/transforms/ac9d958818b1ecb13ab45a3411b44a03/transformed/core-1.19.1/AndroidManifest.xml:26:22-94
+28
+29    <queries>
+29-->[androidx.test:runner:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/d1b3ac361f95e8d621475924ed235857/transformed/runner-1.7.0/AndroidManifest.xml:24:5-28:15
+30        <package android:name="androidx.test.orchestrator" />
+30-->[androidx.test:runner:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/d1b3ac361f95e8d621475924ed235857/transformed/runner-1.7.0/AndroidManifest.xml:25:9-62
+30-->[androidx.test:runner:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/d1b3ac361f95e8d621475924ed235857/transformed/runner-1.7.0/AndroidManifest.xml:25:18-59
+31        <package android:name="androidx.test.services" />
+31-->[androidx.test:runner:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/d1b3ac361f95e8d621475924ed235857/transformed/runner-1.7.0/AndroidManifest.xml:26:9-58
+31-->[androidx.test:runner:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/d1b3ac361f95e8d621475924ed235857/transformed/runner-1.7.0/AndroidManifest.xml:26:18-55
+32        <package android:name="com.google.android.apps.common.testing.services" />
+32-->[androidx.test:runner:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/d1b3ac361f95e8d621475924ed235857/transformed/runner-1.7.0/AndroidManifest.xml:27:9-83
+32-->[androidx.test:runner:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/d1b3ac361f95e8d621475924ed235857/transformed/runner-1.7.0/AndroidManifest.xml:27:18-80
+33    </queries>
+34
+35    <application
+35-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:19:5-69:19
+36        android:name="com.kiran.upitracker.app.UpiTrackerApp"
+36-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:20:9-62
+37        android:allowBackup="false"
+37-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:21:9-36
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.19.1] /home/kiran/.gradle/caches/9.9.3/transforms/ac9d958818b1ecb13ab45a3411b44a03/transformed/core-1.19.1/AndroidManifest.xml:28:18-86
+39        android:dataExtractionRules="@xml/data_extraction_rules"
+39-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:22:9-65
+40        android:debuggable="true"
+41        android:fullBackupContent="@xml/backup_rules"
+41-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:23:9-54
+42        android:icon="@mipmap/ic_launcher"
+42-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:24:9-43
+43        android:label="@string/app_name"
+43-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:25:9-41
+44        android:supportsRtl="true"
+44-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:26:9-35
+45        android:theme="@style/Theme.UpiTracker" >
+45-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:27:9-48
+46        <activity
+46-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:28:9-37:20
+47            android:name="com.kiran.upitracker.app.MainActivity"
+47-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:29:13-65
+48            android:exported="true"
+48-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:30:13-36
+49            android:windowSoftInputMode="adjustResize" >
+49-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:31:13-55
+50            <intent-filter>
+50-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:32:13-36:29
+51                <action android:name="android.intent.action.MAIN" />
+51-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:33:17-69
+51-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:33:25-66
+52
+53                <category android:name="android.intent.category.LAUNCHER" />
+53-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:35:17-77
+53-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:35:27-74
+54            </intent-filter>
+55        </activity>
+56
+57        <receiver
+57-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:39:9-47:20
+58            android:name="com.kiran.upitracker.ingestion.SmsReceiver"
+58-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:40:13-70
+59            android:enabled="true"
+59-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:41:13-35
+60            android:exported="true"
+60-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:42:13-36
+61            android:permission="android.permission.BROADCAST_SMS" >
+61-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:43:13-66
+62            <intent-filter android:priority="999" >
+62-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:44:13-46:29
+62-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:44:28-50
+63                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+63-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:45:17-82
+63-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:45:25-79
+64            </intent-filter>
+65        </receiver>
+66
+67        <service
+67-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:49:9-57:19
+68            android:name="com.kiran.upitracker.ingestion.NotificationEnricher"
+68-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:50:13-79
+69            android:exported="true"
+69-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:51:13-36
+70            android:label="@string/notif_listener_label"
+70-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:52:13-57
+71            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+71-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:53:13-87
+72            <intent-filter>
+72-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:54:13-56:29
+73                <action android:name="android.service.notification.NotificationListenerService" />
+73-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:55:17-99
+73-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:55:25-96
+74            </intent-filter>
+75        </service>
+76
+77        <provider
+77-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:59:9-68:20
+78            android:name="androidx.startup.InitializationProvider"
+78-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:60:13-67
+79            android:authorities="com.kiran.upitracker.debug.androidx-startup"
+79-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:61:13-78
+80            android:exported="false" >
+80-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:62:13-37
+81            <meta-data
+81-->[androidx.emoji2:emoji2:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/a95f0f955a71bea53f7e4c8f93c88d63/transformed/emoji2-1.7.0/AndroidManifest.xml:29:13-31:52
+82                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+82-->[androidx.emoji2:emoji2:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/a95f0f955a71bea53f7e4c8f93c88d63/transformed/emoji2-1.7.0/AndroidManifest.xml:30:17-75
+83                android:value="androidx.startup" />
+83-->[androidx.emoji2:emoji2:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/a95f0f955a71bea53f7e4c8f93c88d63/transformed/emoji2-1.7.0/AndroidManifest.xml:31:17-49
+84            <meta-data
+84-->[androidx.lifecycle:lifecycle-process:2.11.1] /home/kiran/.gradle/caches/9.9.3/transforms/83d0b0fe6be29f08fe95ad3e90129ba6/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:29:13-31:52
+85                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+85-->[androidx.lifecycle:lifecycle-process:2.11.1] /home/kiran/.gradle/caches/9.9.3/transforms/83d0b0fe6be29f08fe95ad3e90129ba6/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:30:17-78
+86                android:value="androidx.startup" />
+86-->[androidx.lifecycle:lifecycle-process:2.11.1] /home/kiran/.gradle/caches/9.9.3/transforms/83d0b0fe6be29f08fe95ad3e90129ba6/transformed/lifecycle-process-2.11.1/AndroidManifest.xml:31:17-49
+87            <meta-data
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+88                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+89                android:value="androidx.startup" />
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+90        </provider>
+91
+92        <service
+92-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:39:9-45:35
+93            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+93-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:40:13-84
+94            android:directBootAware="false"
+94-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:41:13-44
+95            android:enabled="@bool/enable_system_job_service_default"
+95-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:42:13-70
+96            android:exported="true"
+96-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:43:13-36
+97            android:permission="android.permission.BIND_JOB_SERVICE" />
+97-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:44:13-69
+98        <service
+98-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:46:9-52:35
+99            android:name="androidx.work.impl.foreground.SystemForegroundService"
+99-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:47:13-81
+100            android:directBootAware="false"
+100-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:48:13-44
+101            android:enabled="@bool/enable_system_foreground_service_default"
+101-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:49:13-77
+102            android:exported="false" />
+102-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:50:13-37
+103
+104        <receiver
+104-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:54:9-59:35
+105            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+105-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:55:13-88
+106            android:directBootAware="false"
+106-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:56:13-44
+107            android:enabled="true"
+107-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:57:13-35
+108            android:exported="false" />
+108-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:58:13-37
+109        <receiver
+109-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:60:9-69:20
+110            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+110-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:61:13-88
+111            android:directBootAware="false"
+111-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:62:13-44
+112            android:enabled="false"
+112-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:63:13-36
+113            android:exported="false" >
+113-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:64:13-37
+114            <intent-filter>
+114-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:66:13-68:29
+115                <action android:name="android.intent.action.BOOT_COMPLETED" />
+115-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:67:17-79
+115-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:67:25-76
+116            </intent-filter>
+117        </receiver>
+118        <receiver
+118-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:70:9-80:20
+119            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+119-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:71:13-78
+120            android:directBootAware="false"
+120-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:72:13-44
+121            android:enabled="true"
+121-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:73:13-35
+122            android:exported="true"
+122-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:74:13-36
+123            android:permission="android.permission.DUMP" >
+123-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:75:13-57
+124            <intent-filter>
+124-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:77:13-79:29
+125                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+125-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:78:17-88
+125-->[androidx.work:work-runtime:2.12.0] /home/kiran/.gradle/caches/9.9.3/transforms/7492900009fe15313b073d32c039da9c/transformed/work-runtime-2.12.0/AndroidManifest.xml:78:25-85
+126            </intent-filter>
+127        </receiver>
+128
+129        <service
+129-->[androidx.room:room-runtime-android:2.8.5] /home/kiran/.gradle/caches/9.9.3/transforms/714f43c74664ff1f3d7d6b5b370d8755/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+130            android:name="androidx.room.MultiInstanceInvalidationService"
+130-->[androidx.room:room-runtime-android:2.8.5] /home/kiran/.gradle/caches/9.9.3/transforms/714f43c74664ff1f3d7d6b5b370d8755/transformed/room-runtime/AndroidManifest.xml:25:13-74
+131            android:directBootAware="true"
+131-->[androidx.room:room-runtime-android:2.8.5] /home/kiran/.gradle/caches/9.9.3/transforms/714f43c74664ff1f3d7d6b5b370d8755/transformed/room-runtime/AndroidManifest.xml:26:13-43
+132            android:exported="false" />
+132-->[androidx.room:room-runtime-android:2.8.5] /home/kiran/.gradle/caches/9.9.3/transforms/714f43c74664ff1f3d7d6b5b370d8755/transformed/room-runtime/AndroidManifest.xml:27:13-37
+133
+134        <activity
+134-->[androidx.compose.ui:ui-tooling-android:1.13.1] /home/kiran/.gradle/caches/9.9.3/transforms/c53221d22bfe4e281e89c2df337162b0/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+135            android:name="androidx.compose.ui.tooling.PreviewActivity"
+135-->[androidx.compose.ui:ui-tooling-android:1.13.1] /home/kiran/.gradle/caches/9.9.3/transforms/c53221d22bfe4e281e89c2df337162b0/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+136            android:exported="true" />
+136-->[androidx.compose.ui:ui-tooling-android:1.13.1] /home/kiran/.gradle/caches/9.9.3/transforms/c53221d22bfe4e281e89c2df337162b0/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+137        <activity
+137-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:27:9-34:20
+138            android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+138-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:28:13-99
+139            android:exported="true"
+139-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:29:13-36
+140            android:theme="@style/WhiteBackgroundTheme" >
+140-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:30:13-56
+141            <intent-filter android:priority="-100" >
+141-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:31:13-33:29
+141-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:31:28-51
+142                <category android:name="android.intent.category.LAUNCHER" />
+142-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:35:17-77
+142-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:35:27-74
+143            </intent-filter>
+144        </activity>
+145        <activity
+145-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:35:9-42:20
+146            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+146-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:36:13-95
+147            android:exported="true"
+147-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:37:13-36
+148            android:theme="@style/WhiteBackgroundTheme" >
+148-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:38:13-56
+149            <intent-filter android:priority="-100" >
+149-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:31:13-33:29
+149-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:31:28-51
+150                <category android:name="android.intent.category.LAUNCHER" />
+150-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:35:17-77
+150-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:35:27-74
+151            </intent-filter>
+152        </activity>
+153        <activity
+153-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:43:9-50:20
+154            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+154-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:44:13-103
+155            android:exported="true"
+155-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:45:13-36
+156            android:theme="@style/WhiteBackgroundDialogTheme" >
+156-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:46:13-62
+157            <intent-filter android:priority="-100" >
+157-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:31:13-33:29
+157-->[androidx.test:core:1.7.0] /home/kiran/.gradle/caches/9.9.3/transforms/0190d06853b56719476f5d47e37947b1/transformed/core-1.7.0/AndroidManifest.xml:31:28-51
+158                <category android:name="android.intent.category.LAUNCHER" />
+158-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:35:17-77
+158-->/home/kiran/Service/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest6704760633605792510.xml:35:27-74
+159            </intent-filter>
+160        </activity>
+161
+162        <uses-library
+162-->[androidx.window:window:1.5.0] /home/kiran/.gradle/caches/9.9.3/transforms/7c0193ed2b8e06fda7392d51dd45a7d3/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+163            android:name="androidx.window.extensions"
+163-->[androidx.window:window:1.5.0] /home/kiran/.gradle/caches/9.9.3/transforms/7c0193ed2b8e06fda7392d51dd45a7d3/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+164            android:required="false" />
+164-->[androidx.window:window:1.5.0] /home/kiran/.gradle/caches/9.9.3/transforms/7c0193ed2b8e06fda7392d51dd45a7d3/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+165        <uses-library
+165-->[androidx.window:window:1.5.0] /home/kiran/.gradle/caches/9.9.3/transforms/7c0193ed2b8e06fda7392d51dd45a7d3/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+166            android:name="androidx.window.sidecar"
+166-->[androidx.window:window:1.5.0] /home/kiran/.gradle/caches/9.9.3/transforms/7c0193ed2b8e06fda7392d51dd45a7d3/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+167            android:required="false" />
+167-->[androidx.window:window:1.5.0] /home/kiran/.gradle/caches/9.9.3/transforms/7c0193ed2b8e06fda7392d51dd45a7d3/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+168
+169        <activity
+169-->[androidx.compose.ui:ui-test-manifest:1.13.1] /home/kiran/.gradle/caches/9.9.3/transforms/cd7a44ec371c2ad3e1aac04e6a6b0295/transformed/ui-test-manifest-1.13.1/AndroidManifest.xml:23:9-26:79
+170            android:name="androidx.activity.ComponentActivity"
+170-->[androidx.compose.ui:ui-test-manifest:1.13.1] /home/kiran/.gradle/caches/9.9.3/transforms/cd7a44ec371c2ad3e1aac04e6a6b0295/transformed/ui-test-manifest-1.13.1/AndroidManifest.xml:24:13-63
+171            android:exported="true"
+171-->[androidx.compose.ui:ui-test-manifest:1.13.1] /home/kiran/.gradle/caches/9.9.3/transforms/cd7a44ec371c2ad3e1aac04e6a6b0295/transformed/ui-test-manifest-1.13.1/AndroidManifest.xml:25:13-36
+172            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+172-->[androidx.compose.ui:ui-test-manifest:1.13.1] /home/kiran/.gradle/caches/9.9.3/transforms/cd7a44ec371c2ad3e1aac04e6a6b0295/transformed/ui-test-manifest-1.13.1/AndroidManifest.xml:26:13-76
+173
+174        <receiver
+174-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+175            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+175-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+176            android:directBootAware="false"
+176-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+177            android:enabled="true"
+177-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+178            android:exported="true"
+178-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+179            android:permission="android.permission.DUMP" >
+179-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+180            <intent-filter>
+180-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+181                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+181-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+181-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+182            </intent-filter>
+183            <intent-filter>
+183-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+184                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+184-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+184-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+185            </intent-filter>
+186            <intent-filter>
+186-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+187                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+187-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+187-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+188            </intent-filter>
+189            <intent-filter>
+189-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+190                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+190-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+190-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/kiran/.gradle/caches/9.9.3/transforms/728a49c967e843546c5703259274be29/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+191            </intent-filter>
+192        </receiver>
+193    </application>
+194
+195</manifest>

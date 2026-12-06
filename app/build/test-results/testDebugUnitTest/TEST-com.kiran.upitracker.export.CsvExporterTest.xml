@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.kiran.upitracker.export.CsvExporterTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-06T10:23:33.692Z" hostname="Prime" time="0.23">
+  <properties/>
+  <testcase name="writeCsv_10000Rows_completesCleanlyWithExactSum" classname="com.kiran.upitracker.export.CsvExporterTest" time="0.19"/>
+  <testcase name="writeCsv_formatsHeaderPlainDecimalsIsoDatesAndEscapesSpecialChars" classname="com.kiran.upitracker.export.CsvExporterTest" time="0.034"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

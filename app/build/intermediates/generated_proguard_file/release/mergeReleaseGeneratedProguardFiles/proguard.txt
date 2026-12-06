@@ -1,0 +1,14 @@
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.activity.ActivityViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.activity.ActivityViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.detail.TransactionDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.detail.TransactionDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.insights.InsightsViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.insights.InsightsViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.onboarding.OnboardingViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.onboarding.OnboardingViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.review.ReviewQueueViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.review.ReviewQueueViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.settings.SettingsViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.settings.SettingsViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.today.TodayViewModel
+-keep,allowobfuscation,allowshrinking class com.kiran.upitracker.ui.screens.today.TodayViewModel
